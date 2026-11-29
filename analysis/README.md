@@ -1,7 +1,9 @@
 # analysis
 
 Scripts and data behind **Section 5** (refactoring activity summary), **Section 6.1** (RQ1: timing of
-refactoring activity) and **Section 6.2** (RQ2: refactoring motivations) of the Milestone 3 report.
+refactoring activity) and **Section 6.2** (RQ2: refactoring motivations) of the Milestone 3 report, and
+behind the Milestone 4 results on **refactoring contributors**, **production vs test code**, **test updates
+after refactoring** and the **RQ2 motivation labels**.
 Every number in those sections comes from the files in [`data/`](data/), and every file in `data/`
 is produced by the scripts here.
 
@@ -9,12 +11,13 @@ is produced by the scripts here.
 
 - [`../refactoring-extraction/datasets/`](../refactoring-extraction/datasets/): the refactoring CSV of each project.
 - [`../release-dates/`](../release-dates/): the release tables (Section 6.1 only).
-- The Git history of each project at its analysis snapshot commit: commit list and commit messages.
+- The Git history of each project at its analysis snapshot commit: commit list, commit messages, the files
+  changed by each commit, and the files present at the snapshot.
   [`export_git_history.sh`](export_git_history.sh) clones the three repositories and exports them.
 
 ## Reproduce
 
-From the repository root (needs `git`, Python 3.10+ and `matplotlib`):
+From the repository root (needs `git`, Python 3.10+, `matplotlib`, `scipy` and `openpyxl`):
 
 ```
 ./analysis/run_all.sh
@@ -53,7 +56,42 @@ minutes. The run overwrites `analysis/data/`. It uses the same random seed as th
 | `rq2_labeling_sample.csv` | The 300-commit labeling sample (100 per project). Each row has the commit link, date, refactorings and main types, issue / pull-request / other `#N` references, and the message. The empty `motivation_rater1`, `motivation_rater2`, `agreed_motivation` and `notes` columns are for Milestone 4. |
 | `<project>_commit_messages.csv` | Every non-merge commit up to the snapshot with its message data: `is_bot`, number of refactorings (0 = none detected), issue / pull-request / other references, `refactor_word`, `sar_any` (any of the 87 SAR patterns of AlOmar et al.), `sar_specific` (operation-specific subset), `mentions_fix`, `mentions_feature`, informative words in the subject, `has_body`, subject and body. |
 
-Author names and e-mail addresses are not repeated here (they are in the extraction CSVs). In the message text, sign-off and co-author trailer lines are removed and any remaining e-mail address is shown as `[e-mail]`; the statistics are computed on the full, unedited messages.
+### `data/m4_contributors/`: who refactors (Milestone 4, question 2)
+
+| File | Contents |
+|---|---|
+| `contributors.json` | Per project: developers, Gini coefficients of commits, refactorings and design-level refactorings, top-1/top-3 shares, Spearman correlation between commits and refactorings, the ten most active refactorers (share of refactorings, commits and design-level refactorings, Murphy-Hill level mix, production share, active years) and the five most active design-level refactorers. |
+| `<project>_contributors.csv` | Every developer who refactored: commits, refactoring commits, refactorings, design-level refactorings, refactorings per Murphy-Hill level, production refactorings. |
+| `fig_contributors_lorenz.pdf`, `.png` | Share of commits, refactorings and design-level refactorings held by the most active developers. |
+
+*Design-level* refactorings change how responsibilities are divided between classes, packages or the type
+hierarchy (move/extract/inline class, pull up/push down, move method/attribute, move package, ...), in
+production code only. The full list is `DESIGN` in `scripts/m4_contributors.py`.
+
+### `data/m4_tests/`: production vs test code, and test updates (Milestone 4, questions 3 and 5)
+
+| File | Contents |
+|---|---|
+| `tests.json` | Per project. `q3_production_vs_test`: test share of refactorings, of `.java` file changes and of `.java` files at the snapshot; production-only / test-only / mixed refactoring commits; test share per refactoring family. `q5_test_updates`: share of commits with production refactorings that also change test code vs. other commits changing production code (chi-square, Mantel-Haenszel odds ratio by commit size), matching test class updated in the same commit or within 30 days, and test changes per refactoring family. |
+| `<project>_test_updates_by_size.csv` | The test-change rates by number of production `.java` files changed. |
+| `<project>_test_updates_by_family.csv` | For production refactorings of each family: share in commits that also change test code. |
+| `fig_test_updates.pdf`, `.png` | Commits that also change tests, by commit size. |
+
+### `data/rq2_labels/`: RQ2 motivation labels (Milestone 4)
+
+| File | Contents |
+|---|---|
+| `rq2_labels_labelerA.xlsx` | All 300 sampled commits. Each label was first proposed by an AI assistant (Claude) with a one-line reason and a confidence level, then reviewed and corrected by a team member. The column `AI suggestion (do not edit)` keeps the original proposal. |
+| `rq2_labels_labelerB.xlsx` | A second team member's independent labels for a random, stratified subset of 50 commits (seed 6491), made without seeing the proposals or labeler A's labels. |
+| `rq2_agreement.json` | Cohen's kappa between the two team members on the 50 shared commits (overall and per project), the most frequent confusions, and how many AI proposals the reviewer changed. |
+| `rq2_disagreements.xlsx` | The shared commits where the two labelers disagree, with the `Agreed` label decided after discussion. |
+| `rq2_labels_final.csv`, `rq2_results.json` | Final motivation per commit; motivations per project; refactoring families x motivations; chi-square test and Cramér's V. |
+
+`scripts/rq2_results.py` produces the last four files: run it once both labelers are done, fill `Agreed`
+in `rq2_disagreements.xlsx`, and run it again.
+
+E-mail addresses are not repeated in `analysis/data/` (they are in the extraction CSVs); developer names
+appear only in `data/m4_contributors/`, as they appear in each project's public Git history. In the message text, sign-off and co-author trailer lines are removed and any remaining e-mail address is shown as `[e-mail]`; the statistics are computed on the full, unedited messages.
 
 ## Scripts
 
@@ -65,7 +103,10 @@ Author names and e-mail addresses are not repeated here (they are in the extract
 | `scripts/rq1_data.py` | `data/section6_1_rq1/` (all but the figure) |
 | `scripts/rq1_figure.py` | the Section 6.1 figure |
 | `scripts/rq2_data.py` | `data/section6_2_rq2/` |
-| `export_git_history.sh` | commit lists and messages at each snapshot (inputs, kept in `.cache/`) |
+| `scripts/m4_contributors.py` | `data/m4_contributors/` |
+| `scripts/m4_tests.py` | `data/m4_tests/` |
+| `scripts/rq2_results.py` | `data/rq2_labels/` results (once both label files are there) |
+| `export_git_history.sh` | commit lists, messages, changed files and snapshot file lists (inputs, kept in `.cache/`) |
 | `run_all.sh` | runs everything above in order |
 
 ## Unit-test coverage with JaCoCo (requirement 1c, Section 5.8)

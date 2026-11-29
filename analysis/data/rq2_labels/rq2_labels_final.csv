@@ -1,0 +1,301 @@
+id,project,commit,labeler_a_reviewed,labeler_b,final_motivation,secondary_a,secondary_b,evidence_a,evidence_b,families
+c001,checkstyle,a71ce4c0e4339f68001bca9fd1cede621ccdf678,API / dependency / platform,,API / dependency / platform,Design / code smell,,Commit message,,Change Type; Rename; Signature (Parameters / Exceptions)
+c002,checkstyle,0989b5c3954e46b156bf5d2344327f650ddafc8d,API / dependency / platform,,API / dependency / platform,Design / code smell,,Commit message,,Change Type; Modifier / Annotation
+c003,checkstyle,15b8debf99b3b0c600084fccde54d9562bd48b71,Bug fix,,Bug fix,,,Commit message,,Extract; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+c004,checkstyle,5c481899d4cfcb8369dcd0851aef21c2d8c5088a,Bug fix,,Bug fix,,,Commit message,,Change Type
+c005,checkstyle,20e7c597f4ddfdbd8b1025f909d354b9ddfcf3bb,Feature,,Feature,,,Commit message,,Extract
+c006,checkstyle,30438ebdf9fd28a94613e2aaecde776d906349a7,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation; Rename
+c007,checkstyle,9413f1a0af4c6020a810d96fdf667db7afd38556,Bug fix,,Bug fix,Design / code smell,,Commit message,,Modifier / Annotation; Other
+c008,checkstyle,633b3388f792c9e72a10f8f55014ce65a4e548e4,Bug fix,,Bug fix,,,Commit message,,Other; Rename
+c009,checkstyle,b9f2f45c79409e016db6e719679a60e683921c58,Testing,Testing,Testing,,,Commit message,Commit message,Move
+c010,checkstyle,de4485a22bfe8eafc3c2e273fd328a0221d0ff9e,API / dependency / platform,,API / dependency / platform,Readability / naming,,Commit message,,Rename
+c011,checkstyle,a6cece1a5fe0897e0916252f9e94431d4dabb43c,Feature,,Feature,Design / code smell,,Commit message,,Rename
+c012,checkstyle,0b4fe61b923949b0406805bab0bb2e4695abe210,Bug fix,,Bug fix,,,Commit message,,Extract
+c013,checkstyle,661a9b0ddb10922458082573d79e0791ba6f38c2,Bug fix,Bug fix,Bug fix,Readability / naming,,Commit message,Commit message,Modifier / Annotation; Signature (Parameters / Exceptions)
+c014,checkstyle,5d8ca7cb1c4e9c8ff99fc15d46f2e574ebf8b213,Readability / naming,,Readability / naming,,,Commit message,,Extract; Modifier / Annotation; Other
+c015,checkstyle,d734bff020d3525c811a0b273021a5ac5665ade8,Static analysis / conventions,Static analysis / conventions,Static analysis / conventions,,,Commit message,Commit message,Extract
+c016,checkstyle,add2bdfb27494bff5fa9c305d9782f57c6170b18,Bug fix,,Bug fix,Design / code smell,,Commit message,,Change Type; Extract; Inline; Modifier / Annotation; Other; Rename; Signature (Parameters / Exceptions)
+c017,checkstyle,3096cfc2276719974f3bfc8b772b18204a1dfa14,Bug fix,,Bug fix,,,Commit message,,Extract; Inline
+c018,checkstyle,686de78ad4f137d53e412c113ac84f57ac8afed4,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Change Type; Move; Rename
+c019,checkstyle,d12e8db049bbb569a2228e269fbb72daa29e1302,Design / code smell,,Design / code smell,API / dependency / platform,,Commit message,,Change Type; Modifier / Annotation
+c020,checkstyle,67e6b46e9fa424fbd0a2fba611a3a59b30727692,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Modifier / Annotation; Move
+c021,checkstyle,82e3e077f43be242bd67e07cb0f2298c99aded5c,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+c022,checkstyle,b447602ea22c3d910b216031b5eddb01ff3183b0,Readability / naming,,Readability / naming,,,Commit message,,Modifier / Annotation
+c023,checkstyle,0a60a189ed4236fd9be3c26bbb2f27be95e5d967,Feature,,Feature,Design / code smell,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+c024,checkstyle,70bbcd835e7d51062abd2801d3329b791854891c,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+c025,checkstyle,fb1407c204a960223f78ec8429a5581773e5578b,Bug fix,,Bug fix,,,Commit message,,Change Type; Rename
+c026,checkstyle,2880edd6554400955fb950bf8127311c436d2a7a,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Inline; Modifier / Annotation
+c027,checkstyle,f4e5c1e2b27b975c6e7c08380fadb669d6a92b65,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Other
+c028,checkstyle,06716249cfb86d9f213f33a26877112e8ab45adc,Feature,,Feature,,,Commit message,,Extract; Modifier / Annotation; Other; Rename
+c029,checkstyle,7521f1897b007e3acc06ea3330df5124f4206589,Bug fix,,Bug fix,,,Commit message,,Extract
+c030,checkstyle,cdcddbe49e985fccf170f6bb90e4251ea07952d7,Feature,,Feature,,,Commit message,,Other
+c031,checkstyle,993d7b997c905bc183f49ea8a464953ac6eff641,Testing,,Testing,,,Commit message,,Move
+c032,checkstyle,61f2ef243a13f4105965dad88b647f5c64e41f86,API / dependency / platform,,API / dependency / platform,Design / code smell,,Commit message,,Modifier / Annotation; Move; Rename
+c033,checkstyle,204c073294cdca6756bcd546d6af85a797ad7d79,Feature,,Feature,,,Commit message,,Extract; Modifier / Annotation; Move; Signature (Parameters / Exceptions)
+c034,checkstyle,fe85a1ef2aa68c749e11fb07440dc570aac81881,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation; Other; Rename
+c035,checkstyle,d4f2ae5a7c2b9d97750b90d59fc33a378ade8f00,Readability / naming,Readability / naming,Readability / naming,,,Commit message,Commit message,Rename
+c036,checkstyle,a42a3e1733f3c7583177a3c96de65e6a2fd7671f,Readability / naming,,Readability / naming,,,Commit message,,Extract; Modifier / Annotation; Rename
+c037,checkstyle,1116e9220edd9f45135d615c75c3672fab439aa3,Design / code smell,,Design / code smell,Feature,,Commit message,,Extract
+c038,checkstyle,29b3eeed0ce102128447abf5b9a9843d14ba8372,Testing,,Testing,API / dependency / platform,,Commit message,,Move
+c039,checkstyle,41d754a52bb5e22533322c5eb80e66f18d35e3d4,Bug fix,,Bug fix,,,Commit message,,Change Type
+c040,checkstyle,5916abbef317070838ce03a6e982d4490532fc37,API / dependency / platform,,API / dependency / platform,Bug fix,,Commit message,,Modifier / Annotation
+c041,checkstyle,5a4ebe6a7c99b9f83eadb8354f108e3c63632c4f,API / dependency / platform,,API / dependency / platform,,,Commit message,,Change Type; Rename
+c042,checkstyle,e6b25218eb580c74c218f04bdc77bd66e22da1f6,Bug fix,,Bug fix,Readability / naming,,Commit message,,Rename
+c043,checkstyle,e04cbbf23e9273cca31b1cc12142e34fae753542,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation
+c044,checkstyle,7b55584d331154daf37ab8f56b83be2951ef263f,Testing,,Testing,,,Commit message,,Extract
+c045,checkstyle,c9c475a6c7a8cb728ba1c091b386db46f11a781f,Static analysis / conventions,Static analysis / conventions,Static analysis / conventions,,,Commit message,Commit message,Extract; Other
+c046,checkstyle,8c8fee7432c89b47936c27bcc2c7f60f5cc79923,Feature,,Feature,,,Commit message,,Change Type; Extract; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation; Rename
+c047,checkstyle,e0f764de8962100ff1fc3ab96f33e7ef5fb7fd03,Feature,,Feature,,,Commit message,,Extract
+c048,checkstyle,b3f724f871dd57c4db958556df1a73f71c8bd6e5,API / dependency / platform,,API / dependency / platform,Readability / naming,,Commit message,,Change Type; Rename
+c049,checkstyle,823ef8630a9eb7c835b54ff4e6727e4f013ee18d,Design / code smell,Readability / naming,Readability / naming,Readability / naming,,Commit message,Commit message,Rename
+c050,checkstyle,7823165cce4d7978fe928d8ada0a4861c950ff0f,Feature,,Feature,,,Commit message,,Change Type; Rename
+c051,checkstyle,fca2fd4d07ad057664ec43b83a3835693a1b1c88,Design / code smell,,Design / code smell,,,Commit message,,Extract; Move
+c052,checkstyle,1560a6eb7c8156de6c0cbc62226937b852600f44,Testing,,Testing,,,Commit message,,Move
+c053,checkstyle,d38fe79e46c45046ac69ea8945f8c9202b190172,Design / code smell,Unknown,Unknown,,,Commit message,None (Unknown),Change Type; Other; Rename
+c054,checkstyle,5d7063c660b241bce251f1a8c89394619f2791fb,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation; Rename
+c055,checkstyle,2b513003fe01e3ace0f269f7282a18e10249d32d,Testing,,Testing,,,Commit message,,Inline
+c056,checkstyle,edd5ba536dfe706caf27fb4745105d646f572021,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation
+c057,checkstyle,7f65ac9c09d4e0ae5afa5b4709c7a8a136b6bd7f,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Extract; Modifier / Annotation
+c058,checkstyle,2be5797d7b34cb65f8d70b02ff7b20d4323c9360,Feature,,Feature,,,Commit message,,Extract; Other
+c059,checkstyle,28da7d5666e32903523b1f97d830589fcb4bee4c,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Move
+c060,checkstyle,a2b8be14bb1230f1b184701bae8bcc7af102bb25,Static analysis / conventions,Static analysis / conventions,Static analysis / conventions,,,Commit message,Commit message,Extract
+c061,checkstyle,68959eeefff4d4a5b295cefbec242c643d523c6b,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+c062,checkstyle,4b95f33697750ed910d59830fc9c649f094d88f8,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Other
+c063,checkstyle,873db7cbc05619b19a5659edd1406c7288820068,Testing,,Testing,,,Commit message,,Move
+c064,checkstyle,bf47b9f231c5aefe7edef0e8815dd9db654f11cc,Testing,,Testing,,,Commit message,,Move; Rename
+c065,checkstyle,d2551035044a845fd1b3e345f2470875a43a8991,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation; Move; Signature (Parameters / Exceptions)
+c066,checkstyle,064c119e28c95876ed788eba3972082de88d4f19,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Modifier / Annotation; Move; Other
+c067,checkstyle,9f330216a37fe821ee49b88504c779119be79c20,Bug fix,,Bug fix,,,Commit message,,Extract
+c068,checkstyle,585738d956083eb27fb57a6e3f43c9c05ef43d70,Design / code smell,,Design / code smell,,,Commit message,,Other
+c069,checkstyle,70f209a2202f1bf5a560c510615d598a4d4d4cc0,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+c070,checkstyle,9f4fa74a728983807fa782f3eca68a8bd88d4f28,Testing,,Testing,,,Commit message,,Extract
+c071,checkstyle,4c43406153cb5abc6c394a32625af9a7b1c6811e,Bug fix,Feature,Bug fix,Feature,,Commit message,Commit message,Change Type; Extract; Other; Rename
+c072,checkstyle,a7bede3cb47427c4853b0375b873d541b99a38f3,Bug fix,,Bug fix,,,Commit message,,Change Type; Extract
+c073,checkstyle,7770f2a2c25c41bf024355f19caac358419110a6,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Other
+c074,checkstyle,93837326e2eed69abd1b78a6099be8cae2552438,Testing,,Testing,,,Commit message,,Modifier / Annotation
+c075,checkstyle,46378dadb508320f14737a44c75a832dc5c8120c,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Extract; Other
+c076,checkstyle,2f1b20f220a0325b2ca5f0c84b691fabbbb94126,Testing,,Testing,,,Commit message,,Modifier / Annotation
+c077,checkstyle,44cc8b53c90117295151ea6723f859287f51dda5,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation
+c078,checkstyle,e41564bf9a315d1c2c5d860a9c9d07267e6a9522,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Modifier / Annotation; Rename
+c079,checkstyle,481caed3a04eac2e4f7ab91c08d5eace8ede10ac,Readability / naming,,Readability / naming,,,Commit message,,Modifier / Annotation
+c080,checkstyle,289ef67e9e9ee424723b8aa22ae7a6d31f126d23,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation; Signature (Parameters / Exceptions)
+c081,checkstyle,85c205ca68750c280bead346cd26f1645b82889f,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation
+c082,checkstyle,a2fded8ed742d341c47b818d79aaa90cc849273e,Feature,,Feature,Design / code smell,,Commit message,,Extract
+c083,checkstyle,1a7694f787314c10700fb3d038c524e33542b950,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+c084,checkstyle,3da466b9bfd816807a77d923fa2f323966d072bf,Feature,,Feature,Bug fix,,Commit message,,Other
+c085,checkstyle,9920857810ecc9efdbca19e2749b75abc0cbbf14,Design / code smell,,Design / code smell,,,Commit message,,Move
+c086,checkstyle,ebfc50d227b7514505007aa111d6bf0e7e09f926,Feature,,Feature,,,Commit message,,Extract; Inline; Rename
+c087,checkstyle,4b0056e9e5a909718c33d6b5a2e290ed66dc7e07,Testing,,Testing,,,Commit message,,Extract
+c088,checkstyle,cb8b26f2a182578aad097318d187ffd05ad48dff,Bug fix,,Bug fix,,,Commit message,,Change Type
+c089,checkstyle,fca8c918043974fcf6cc59e5d4161ada0b7c4c76,Feature,,Feature,,,Commit message,,Modifier / Annotation
+c090,checkstyle,ed6c2ea1336f2b46b9f64dffc417f608c8de5067,Performance,,Performance,,,Commit message,,Other
+c091,checkstyle,b8f2d25b644bf719774c5516e0681d54e38f6e36,Feature,,Feature,,,Commit message,,Change Type; Modifier / Annotation; Rename
+c092,checkstyle,2ec9ba6c5048bb6956d78f32d3c648c37c795314,Bug fix,,Bug fix,,,Commit message,,Inline; Other
+c093,checkstyle,195dae3086c8f295d7ee2fcaa4d446d4eb6eb315,Feature,Design / code smell,Feature,,,Commit message,Commit message,Extract; Inline
+c094,checkstyle,b222e8789df2381550dcda40b72f38d896cfa197,Bug fix,,Bug fix,,,Commit message,,Extract; Modifier / Annotation
+c095,checkstyle,dc84f7ea6f8962f9f567f8692d609b295a66139a,API / dependency / platform,,API / dependency / platform,,,Commit message,,Extract; Modifier / Annotation
+c096,checkstyle,d5b1bc2d3f5b68593d0ad23e83a8b6d83446b3aa,Testing,,Testing,,,Commit message,,Move
+c097,checkstyle,2e572720e6c20f8b34b4616df470ad7fdb3d5b16,Feature,,Feature,,,Commit message,,Extract; Signature (Parameters / Exceptions)
+c098,checkstyle,b1cfd257eb46dba42033984145134eae5880f657,Feature,Feature,Feature,,,Commit message,Commit message,Move
+c099,checkstyle,28f29e4c984488faaa9f4a0a264eea6b42f2ddad,Feature,,Feature,,,Commit message,,Other
+c100,checkstyle,8c4237788647e26b644b497435da09405955f716,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Rename
+j001,jabref,5e0a26ed248a13c44aa66e48649f3958f178281b,Bug fix,,Bug fix,,,Commit message,,Change Type
+j002,jabref,d05217092ef7ae28fdbbd98fd5f6b5e323191f23,Bug fix,,Bug fix,Design / code smell,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename
+j003,jabref,53a16c36c744ce2993323630ea87094926602204,Testing,,Testing,,,Commit message,,Move
+j004,jabref,467c8019cd440b2572a0493e360578c0b678841a,Unknown,Unknown,Unknown,,,Commit message,None (Unknown),Other
+j005,jabref,e66f5be7d82c7a7618fe327fe958ec57a25ea598,Feature,,Feature,,,Commit message,,Inline; Rename; Signature (Parameters / Exceptions)
+j006,jabref,a8b0fdbfb16323af382df87ebb8f0fad62acd848,Testing,,Testing,Design / code smell,,Commit message,,Rename
+j007,jabref,5a8b639f487214e38a026299b16162c12ff441c8,Bug fix,,Bug fix,,,Commit message,,Change Type
+j008,jabref,6726d3d073ba64d81d9143aa2c6edd7ec4ef41a7,API / dependency / platform,API / dependency / platform,API / dependency / platform,,,Commit message,Commit message,Change Type
+j009,jabref,fba1dafdd207c95080a2366f286cabb991132b95,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+j010,jabref,dc49159a99f2c611bdaeaff8f5e2b10015423266,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation; Move; Signature (Parameters / Exceptions)
+j011,jabref,14ef7704d71337a6a3669d777dc78d237b63afa9,Feature,,Feature,,,Commit message,,Modifier / Annotation
+j012,jabref,26b5a96cee2c9b57e2dd77fdc73dde8811098441,Bug fix,,Bug fix,Readability / naming,,Commit message,,Change Type; Rename
+j013,jabref,63cb316d2020aa61ed113c77f6e97ad24dcaa96b,Design / code smell,,Design / code smell,,,Commit message,,Move
+j014,jabref,1069015d7a762e0638b83314455bf35f70e3ce5a,Feature,,Feature,,,Commit message,,Change Type
+j015,jabref,9c512e8894914987e0b7d81a3b24e45fecc21851,Design / code smell,,Design / code smell,API / dependency / platform,,Commit message,,Change Type; Extract; Modifier / Annotation
+j016,jabref,a278d96bb53f65ceef640991320c26e656ba26a0,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Change Type; Extract; Inline; Modifier / Annotation; Other; Rename
+j017,jabref,a31ef0ba5b2f2853ad6722e2271f9f8bcde72a8a,Bug fix,,Bug fix,,,Commit message,,Change Type; Rename
+j018,jabref,16512eda2964da4a24386a76b7f3158487d71e4f,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Signature (Parameters / Exceptions)
+j019,jabref,66af49422b10c06d7ce6729f8887900b04c2d55a,Feature,,Feature,,,Commit message,,Extract
+j020,jabref,bddbc05f4f33caf3f1f1033541cbbeff5a7a9659,Bug fix,,Bug fix,Feature,,Commit message,,Change Type; Rename
+j021,jabref,3a2d64153f2f3d9a6bdc44b74f79b37817867eda,Bug fix,,Bug fix,,,Commit message,,Signature (Parameters / Exceptions)
+j022,jabref,aa60dd67223cb3cfdf5ffe8446f8baf3f329c1c2,Bug fix,,Bug fix,,,Commit message,,Signature (Parameters / Exceptions)
+j023,jabref,30385113660739bc6af4dd32d08b9908a5f7cde3,Feature,,Feature,Design / code smell,,Commit message,,Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+j024,jabref,75bd3273e940b0ee783ef7ed2f570848fdb631e8,Feature,,Feature,Bug fix,,Commit message,,Extract; Move; Rename
+j025,jabref,ba24c126c523b663a444cb8aa17421ab829eeef3,Bug fix,,Bug fix,,,Commit message,,Extract
+j026,jabref,44a229b1ad61e0d6217ffab9a73fd3d4ad4a1122,Design / code smell,Design / code smell,Design / code smell,Feature,,Commit message,Commit message,Other
+j027,jabref,1c7c3c044310c7f4639912865161e0420be3e852,Feature,,Feature,,,Commit message,,Modifier / Annotation; Other
+j028,jabref,8fa19defbe7a34a637cb081a6b8905f70c56dee0,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation
+j029,jabref,ce3f543a8210510c549eb4ad939c4ad9c65a05e4,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Change Type
+j030,jabref,574ca59beaee0ee7dad830dc14be7ed49e44f6d3,Feature,Feature,Feature,,,Commit message,Commit message,Change Type; Extract; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j031,jabref,a19ff59a94a0f79c68657b6dad18a42ce036731e,API / dependency / platform,,API / dependency / platform,Readability / naming,,Commit message,,Change Type; Modifier / Annotation; Other
+j032,jabref,2aac4a94d7356e514c9ec10fed967a96237bf93b,Feature,,Feature,Design / code smell,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Signature (Parameters / Exceptions)
+j033,jabref,b06e4dc4eb5ca5125f35a39af6bb0aa241d4af39,Feature,,Feature,,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j034,jabref,ab2eba9b8d27c4c1b577a8e918473b1b4e795829,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation
+j035,jabref,2b15c0ea98bb62505939195888b5953086852f93,API / dependency / platform,,API / dependency / platform,Feature,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j036,jabref,28e7b2b18c0d3bb6008b6cbaecaa32377edc14e4,Design / code smell,,Design / code smell,,,Commit message,,Move
+j037,jabref,e59f6b5f6e456f25ebe4cf387c03f8b33cba999a,Unknown,,Unknown,,,Commit message,,Extract; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation; Move; Rename
+j038,jabref,b438c8530206ab770ff00f7cd4018f9e03988052,Feature,,Feature,,,Commit message,,Change Type; Rename
+j039,jabref,525679ac28f8062667a760db9636f9054ddfa837,Feature,,Feature,,,Commit message,,Inline
+j040,jabref,cd1817004bc17a69138914f4e4ca49064822b269,Bug fix,,Bug fix,,,Commit message,,Signature (Parameters / Exceptions)
+j041,jabref,15c7981b23d46b06da9b7b468d42fc179e01d3ec,Feature,,Feature,,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename
+j042,jabref,1b72f946c29c3b2dc623bf86abaf6145b1569da3,Feature,,Feature,,,Commit message,,Modifier / Annotation; Rename
+j043,jabref,63368db7a6d9cd4e1bade4bdff49d9d631655d1a,Bug fix,,Bug fix,API / dependency / platform,,Commit message,,Change Type; Rename; Signature (Parameters / Exceptions)
+j044,jabref,c9e4b236b7b2634976e1bc3c523e180a914ab92e,Feature,Feature,Feature,Design / code smell,,Commit message,Commit message,Change Type; Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+j045,jabref,f8bcc4a6651228fdb1ba7b072c7addefa217bd4f,Static analysis / conventions,Static analysis / conventions,Static analysis / conventions,,,Commit message,Commit message,Modifier / Annotation; Rename
+j046,jabref,2aa300a87d925420d7590bb206083b889904087f,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Inline; Modifier / Annotation; Signature (Parameters / Exceptions)
+j047,jabref,18db8f1d622023ecc5def46824599de3b27997a8,Feature,,Feature,,,Commit message,,Other
+j048,jabref,793fa88455410e65281acdda37676deb928bbbba,Bug fix,,Bug fix,,,Commit message,,Signature (Parameters / Exceptions)
+j049,jabref,f20b4657e30cb00fffa551ee850fb73b57e92215,Feature,,Feature,,,Commit message,,Change Type; Other; Rename; Signature (Parameters / Exceptions)
+j050,jabref,94bc5c2c74adb7f034855bc4a362433bd2523294,Bug fix,,Bug fix,Design / code smell,,Commit message,,Change Type; Modifier / Annotation; Other; Rename; Signature (Parameters / Exceptions)
+j051,jabref,0cf15bf5ab2f571fc1140080f21cb34969cbd613,Feature,,Feature,,,Commit message,,Extract
+j052,jabref,efdd24c592a212a81e7f91164fe0d2a914cc5e09,Readability / naming,,Readability / naming,,,Commit message,,Change Type; Extract; Inline; Modifier / Annotation; Other; Rename; Signature (Parameters / Exceptions)
+j053,jabref,9c4f62f4745f0ad1bd31b568cb51c3dd3beb33af,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+j054,jabref,2381aa2252aa800eff2c449ecdcf161917d512a8,Bug fix,,Bug fix,Static analysis / conventions,,Commit message,,Change Type; Extract; Modifier / Annotation
+j055,jabref,78b08b5b9c7cb4cce8d186003b57f94b7191cb07,Bug fix,,Bug fix,Feature,,Commit message,,Inline; Modifier / Annotation; Rename
+j056,jabref,c37216282aa486ca2750c61e789225362e3fccdd,Feature,,Feature,,,Commit message,,Extract; Rename
+j057,jabref,99d2bf2739621b2677ba0a08280f0b059bd452ac,Design / code smell,,Design / code smell,,,Commit message,,Extract; Modifier / Annotation; Move; Rename
+j058,jabref,accd387297c8044a13b1fed924ab004a5acf0627,Performance,,Performance,,,Commit message,,Change Type; Modifier / Annotation; Move
+j059,jabref,33ee8c44289a608915da9f99a0eb801b0cf42090,Design / code smell,,Design / code smell,,,Commit message,,Extract; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation; Rename
+j060,jabref,41edd28a8d374f059e00215d8a4a531cfd68a866,Design / code smell,,Design / code smell,,,Commit message,,Extract; Rename
+j061,jabref,25a8cd3b9876df5372f82e274e5742f886dc9f1b,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j062,jabref,2d0f4dd9e8bc931cc4264eabf3a9d2400b4181ac,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Signature (Parameters / Exceptions)
+j063,jabref,fa40343dc946c96143d29f7e90c26b1cdcb0226a,Readability / naming,,Readability / naming,,,Commit message,,Signature (Parameters / Exceptions)
+j064,jabref,2f88ba226a1073071322cbb4f6bf6523117072ad,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Hierarchy (Pull Up / Push Down / Extract Superclass); Inline; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j065,jabref,31cfadd6cd33718706e8ec8611d5554b77e730cb,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation
+j066,jabref,ddb66da32e77eed2d58b90fdeb472a71bfc8e7d1,Feature,,Feature,Design / code smell,,Commit message,,Extract; Rename
+j067,jabref,90276f357e40be312283223832d48388eb44b5a7,Bug fix,,Bug fix,Readability / naming,,Commit message,,Rename
+j068,jabref,a0e2564806050247bce6056a6c108b87bab315b3,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j069,jabref,51d782688a98ba89575a518c9c7e58670c0da916,Bug fix,,Bug fix,,,Commit message,,Other
+j070,jabref,64830011418661e038f9784003bcecc94ec2ef55,Feature,,Feature,,,Commit message,,Rename; Signature (Parameters / Exceptions)
+j071,jabref,2f7626e9038fdfd2837a5d82e4b264480e6a14dd,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Move
+j072,jabref,f43c005ec021d90576424b4e22471e93531cf82c,Design / code smell,,Design / code smell,Bug fix,,Commit message,,Rename
+j073,jabref,2987648e431d6fb090d7a1140ba3ff0b00a2f265,Bug fix,,Bug fix,,,Commit message,,Change Type; Rename; Signature (Parameters / Exceptions)
+j074,jabref,c5d6f1b8186f653288b2926c5d092451b97bf3d4,Testing,,Testing,,,Commit message,,Modifier / Annotation
+j075,jabref,22d6b4384f13484344e49d5aca75490add632564,Feature,,Feature,,,Commit message,,Modifier / Annotation
+j076,jabref,4c5e2395f5522c4f6f8531f3fe3166c0a2647ef0,Feature,Feature,Feature,,,Commit message,Commit message,Inline; Signature (Parameters / Exceptions)
+j077,jabref,30e885110099c2fdcd7ada1b0b3ecbf95368b3f7,Feature,,Feature,Design / code smell,,Commit message,,Modifier / Annotation; Move; Other; Signature (Parameters / Exceptions)
+j078,jabref,9def6eef86f3c2a9b2220e44d297e1b0bb8ac551,Design / code smell,,Design / code smell,,,Commit message,,Extract
+j079,jabref,63634b08b5429f07a7efe3ac017c0aa135f5d622,API / dependency / platform,,API / dependency / platform,,,Commit message,,Change Type; Modifier / Annotation; Other; Rename
+j080,jabref,0313b4e77f94ebeaa2b3cf2e078c6f43c24d2872,Bug fix,,Bug fix,,,Commit message,,Extract; Signature (Parameters / Exceptions)
+j081,jabref,2415edb3a057b3571511acc544e3e089d8885d05,Readability / naming,Static analysis / conventions,Readability / naming,,,Commit message,Commit message,Other; Rename
+j082,jabref,1c1ec4b823e898d5dcc1eef6bac2a7384d6f7293,Feature,,Feature,,,Commit message,,Change Type
+j083,jabref,95944086aafbd73f67a46fcd2a7f24d68ca4835a,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j084,jabref,fc82796f1f99c00a01ccdb9dd4fff792a40b7e75,Performance,,Performance,,,Commit message,,Change Type
+j085,jabref,ae4d4daf3920d8919e351d7d4d2dc235e94bfdc7,Readability / naming,,Readability / naming,,,Commit message,,Rename
+j086,jabref,dd7a757b9a4446bbbadb3acc00f187c3b85115cb,Feature,,Feature,,,Commit message,,Change Type; Extract; Inline; Move; Rename; Signature (Parameters / Exceptions)
+j087,jabref,01f668880c339975625028a422f18e0950dd5583,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation; Rename
+j088,jabref,7c291bf8c21ea2c0c5f3167702e88e6b42486cc8,API / dependency / platform,,API / dependency / platform,,,Commit message,,Change Type; Extract; Inline; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j089,jabref,56b9a67eb569897bd4c7d7a26e7cde8b70d94639,Feature,Feature,Feature,Design / code smell,,Commit message,Commit message,Change Type; Extract; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j090,jabref,c9445d4e7bbd6b1b80581f837e4b964fc8baf913,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Rename
+j091,jabref,b028c9cf7ad6b21d3f450aa95a62e26fa096e81c,Feature,,Feature,,,Commit message,,Change Type; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+j092,jabref,452147d241d0995631f2c9a20b14cf1a5b86ece9,Bug fix,,Bug fix,,,Commit message,,Change Type; Extract; Inline; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j093,jabref,70db00d7942b2c4cb2a1d7d23dcedd0929dcdea1,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Signature (Parameters / Exceptions)
+j094,jabref,bef862f6b43a74459e4c62889cc12dac3e60e780,API / dependency / platform,,API / dependency / platform,Feature,,Commit message,,Extract; Move; Other
+j095,jabref,9d946f7b216a41cefcac8acf63368644069c3efe,Unknown,,Unknown,,,Commit message,,Inline
+j096,jabref,ef088e2fe126b71f4a856966073ce83ee8db0ce8,API / dependency / platform,API / dependency / platform,API / dependency / platform,,,Commit message,Commit message,Extract; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j097,jabref,9a5b7d1c31c4bbbdf945acdbb9a633efd14073d4,Feature,Feature,Feature,,,Commit message,Commit message,Change Type; Extract; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+j098,jabref,e9a6c5a6f7cb11df7b3ec161a2f66d9650f036c0,API / dependency / platform,,API / dependency / platform,,,Commit message,,Inline; Modifier / Annotation
+j099,jabref,edfa2fa81e658184a9c68fbc4b254368601274c5,Testing,,Testing,,,Commit message,,Extract; Rename
+j100,jabref,0bdbf1375426a6cef156f49c03b6a9cdc97d4dae,Design / code smell,,Design / code smell,,,Commit message,,Other; Rename
+m001,mockito,8aed4e4003715abad92b9d160a4b0668e8cc17ad,Bug fix,,Bug fix,,,Commit message,,Change Type; Modifier / Annotation; Move; Other; Rename
+m002,mockito,1f1d4d0e734713c3f09313465ed1800b8fb50069,Feature,,Feature,,,Commit message,,Change Type; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+m003,mockito,26109de628472d81c5fd646d23cacfe0ea003bbd,API / dependency / platform,,API / dependency / platform,,,Commit message,,Move
+m004,mockito,b1d270c2bb0705741bbe33c8ea4f2b9dead48334,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Change Type; Inline; Modifier / Annotation
+m005,mockito,106ebcfac809c578b128cf909e7f3f344f87ee69,Feature,,Feature,API / dependency / platform,,Commit message,,Signature (Parameters / Exceptions)
+m006,mockito,98a997f7d3577e3f1c37bc9d88f18abd0a4bf9e4,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Modifier / Annotation
+m007,mockito,7704b9beec0a2b85d3e391af8115b57a2da7cf38,Feature,,Feature,,,Commit message,,Other; Rename
+m008,mockito,b7b9c5cf1f8210713434255e8c8274d29eef4032,Feature,,Feature,Design / code smell,,Commit message,,Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+m009,mockito,19afb6535b8dbe3b0c9bf923b37d89ab9bf4cbb1,Readability / naming,,Readability / naming,,,Commit message,,Rename
+m010,mockito,39e5d84e5b0fc10a2884748dfa008bbb26d5d03d,Feature,,Feature,,,Commit message,,Extract; Modifier / Annotation; Move
+m011,mockito,c9c5bf3e89fa617bb853f7d171e2c577e795e4fc,API / dependency / platform,,API / dependency / platform,,,Commit message,,Move
+m012,mockito,c11da9ac11a373eb6f643363452d2ba9220b1cf2,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Rename
+m013,mockito,2d036ecf1d7170b4ec7346579a1ef8904109530a,Bug fix,,Bug fix,,,Commit message,,Extract; Modifier / Annotation
+m014,mockito,5fce176e6ffff16abe3eefad2eb71833c6b0401d,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Rename
+m015,mockito,ab03b6366fc68287f6756c4e6d0bb140ba5450d6,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation
+m016,mockito,9315918ba6290ae7b46e429d183eb47fb8c7be54,Bug fix,,Bug fix,,,Commit message,,Modifier / Annotation; Rename
+m017,mockito,45b98cb06698ea2ce1b25d6e5bf9ca5e0b1dc1a5,Readability / naming,,Readability / naming,API / dependency / platform,,Commit message,,Move; Rename
+m018,mockito,17f010cdf38ef4e1b3a0b27299c243851f3d281e,Feature,,Feature,,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename
+m019,mockito,cf55a936d4ec3e68dc85732f7db544b7a140db12,Feature,Feature,Feature,,,Commit message,Commit message,Change Type; Inline; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+m020,mockito,9888504f277d525b3c3c262e234a74a5a8fc637f,Bug fix,,Bug fix,,,Commit message,,Extract; Rename; Signature (Parameters / Exceptions)
+m021,mockito,3b81618b206863646f28c0cff016d820b5cac32e,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation
+m022,mockito,f366c3deea86d82384dd9b0ec5b95978be41d47e,Readability / naming,,Readability / naming,Design / code smell,,Commit message,,Change Type; Rename
+m023,mockito,91223f830552ce3bb5daf7095f4f30767e072b96,Feature,,Feature,,,Commit message,,Extract
+m024,mockito,b513df833a7bf4f2ae08a68b88535b5891a6e370,Design / code smell,Testing,Design / code smell,Testing,,Commit message,Commit message,Change Type; Modifier / Annotation; Other; Rename
+m025,mockito,c69a4d39130e291b56131fdf03c807b48be77eab,Feature,,Feature,API / dependency / platform,,Commit message,,Extract; Move; Rename; Signature (Parameters / Exceptions)
+m026,mockito,401265ffb48d318e7a717a9089ef01f9de9a49af,Design / code smell,,Design / code smell,,,Commit message,,Extract; Rename
+m027,mockito,4003e40771d15ba6ccea5941e00cdf1b231244f3,Bug fix,,Bug fix,,,Commit message,,Extract; Modifier / Annotation; Rename
+m028,mockito,aafe27f22382732380a7b79fd250c615b8d7ca03,Readability / naming,,Readability / naming,Static analysis / conventions,,Commit message,,Extract; Rename
+m029,mockito,f4a654fd26bfe2afac6b7fd03347dde79b882840,API / dependency / platform,,API / dependency / platform,,,Commit message,,Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation; Move
+m030,mockito,057ebddcc4e2ffd98703db1f9b7bb6e169a8e51a,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Extract
+m031,mockito,64b87cb588376d8ed9b9a63ee3e31368dd71e087,API / dependency / platform,,API / dependency / platform,Bug fix,,Commit message,,Move
+m032,mockito,b376385a8487df5d285f4ba9131b56ba45e1629a,Feature,,Feature,,,Commit message,,Change Type; Extract; Rename
+m033,mockito,db4912e338a991a31429acfa7c64b4cefd3f0240,Feature,Feature,Feature,,,Commit message,Commit message,Change Type; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+m034,mockito,383a6af9a6c1fbc68bd2c3efbb67cbe2eb6e6673,API / dependency / platform,API / dependency / platform,API / dependency / platform,,,Commit message,Commit message,Modifier / Annotation
+m035,mockito,039d365570338eb608ef4c1167d3e8ec660c97ab,Unknown,,Unknown,,,Commit message,,Change Type; Inline; Modifier / Annotation; Move; Rename
+m036,mockito,ae1af27799f53dfeeb23cda187a9247afc0cd951,Design / code smell,Design / code smell,Design / code smell,,,Commit message,Commit message,Change Type; Modifier / Annotation; Other; Signature (Parameters / Exceptions)
+m037,mockito,fd6f88f129003ccbf4dc175f7b76a4bdec9ff493,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Signature (Parameters / Exceptions)
+m038,mockito,f2c5d3a02d211ba96e99f3c93133adac1df60f64,Feature,Feature,Feature,,,Commit message,Commit message,Modifier / Annotation; Other
+m039,mockito,59069349f899e36c05149beaebd49967b48be45e,Readability / naming,,Readability / naming,,,Commit message,,Change Type; Rename
+m040,mockito,88d0b0402c578d1045a6c1e7f0989a62342f131a,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation
+m041,mockito,14ee844ec227d5a98959c27170117ed9c9c7eae7,Design / code smell,API / dependency / platform,Design / code smell,Bug fix,,Commit message,Commit message,Modifier / Annotation
+m042,mockito,5950ae4b34ceaefb3e44660ae8f393ff718ab6f9,Design / code smell,,Design / code smell,API / dependency / platform,,Commit message,,Change Type; Modifier / Annotation; Move
+m043,mockito,ca9247f149aff8a36f239c451b817af2a34b28ab,Unknown,,Unknown,,,None (Unknown),,Extract; Modifier / Annotation; Move; Rename
+m044,mockito,7c0b4f49f331ab74cea4e79aa510a3b3ce9776c7,Feature,,Feature,,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+m045,mockito,075acb4884b6ac0afd261249dc2939d4d0bb29bf,Bug fix,,Bug fix,,,Commit message,,Extract
+m046,mockito,9eebf1cfb0062e36634fd6d5bcbc047af0ae8fcc,Design / code smell,,Design / code smell,API / dependency / platform,,Commit message,,Change Type; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation
+m047,mockito,58ec94e72c100bb289ade965e6fbdf027db878be,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Modifier / Annotation
+m048,mockito,128cfe3509932cc2d5f60dce2114e2d4e39f33ef,Bug fix,,Bug fix,,,Commit message,,Rename
+m049,mockito,f287295935eeb13d87d64993e3a760378d9dc1c5,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Extract; Inline; Signature (Parameters / Exceptions)
+m050,mockito,ff55022c57efaa16c80d32234825aae502c75dad,API / dependency / platform,,API / dependency / platform,Feature,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+m051,mockito,033e211b59dfe72ef84032a37d52173bd0dce8bb,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation; Move
+m052,mockito,d6d4dd14a6fcec610b5ccc79e9f65d5af1544178,API / dependency / platform,,API / dependency / platform,Performance,,Commit message,,Extract; Inline; Signature (Parameters / Exceptions)
+m053,mockito,6e1ceb8d608d85ad6fcabc6f39b0745544136502,Design / code smell,,Design / code smell,,,Commit message,,Inline
+m054,mockito,af3f87a6bd2d104ad9ad1fb2969dfddf5437e036,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Modifier / Annotation; Rename
+m055,mockito,9f532870b51bcdc52717bc786660040da9f6954b,Feature,Feature,Feature,,,Commit message,Commit message,Change Type; Modifier / Annotation; Rename; Signature (Parameters / Exceptions)
+m056,mockito,8bbf6361f96b19e60e04a898d816ba3dbfe06c29,Feature,,Feature,,,Commit message,,Extract; Modifier / Annotation
+m057,mockito,7342c3c8a7f72ae21dbc683053aefc8d026554b2,Design / code smell,,Design / code smell,,,Commit message,,Change Type
+m058,mockito,5bfd28b8bc676a93b5dc97e1b94f5f2a733700a9,API / dependency / platform,API / dependency / platform,API / dependency / platform,,,Commit message,Commit message,Modifier / Annotation
+m059,mockito,97b4fc9b1d079f5b0731f0e41a847a0e7ffc2af6,Readability / naming,,Readability / naming,,,Commit message,,Modifier / Annotation
+m060,mockito,420c1e861f1632b6b3f85eff667cfab1f3c2b0d0,API / dependency / platform,,API / dependency / platform,Design / code smell,,Commit message,,Change Type; Modifier / Annotation; Rename
+m061,mockito,c5a34a6aa84dc8c515c02233d7c55c7c971d16b3,Feature,,Feature,,,Commit message,,Change Type; Signature (Parameters / Exceptions)
+m062,mockito,d52d8f4d6c543a8666991f4aec41098434e27639,Bug fix,,Bug fix,,,Commit message,,Change Type; Extract
+m063,mockito,ff43fde23061fcf7e6b11d0094b30aebd587e7dd,Static analysis / conventions,,Static analysis / conventions,,,Commit message,,Change Type
+m064,mockito,e4673b53d25c15bddedbc6d76c8f910340e9fe64,Feature,,Feature,API / dependency / platform,,Commit message,,Extract; Modifier / Annotation
+m065,mockito,534d0bd32ac28ec2242d9fd4179e371d529ab846,API / dependency / platform,,API / dependency / platform,,,Commit message,,Move
+m066,mockito,300ef64a343b7b9b99d94792359c4ba5e0099d28,API / dependency / platform,,API / dependency / platform,Design / code smell,,Commit message,,Modifier / Annotation; Move
+m067,mockito,0080ff67e46ebed2a7d6c0e4bab7503215f9ea2c,Bug fix,,Bug fix,API / dependency / platform,,Commit message,,Modifier / Annotation; Move
+m068,mockito,ccd5e85a0c60e7f3ae10ac86db1e5110966e9d41,Bug fix,Bug fix,Bug fix,,,Commit message,Commit message,Extract; Signature (Parameters / Exceptions)
+m069,mockito,57ebef695c4b323da0fba48f2375fda306ce26ef,Readability / naming,Readability / naming,Readability / naming,API / dependency / platform,,Commit message,Commit message,Modifier / Annotation; Rename
+m070,mockito,586298333962b82c2b853cecd3399dce70cd64c2,Testing,,Testing,Design / code smell,,Commit message,,Change Type; Extract; Move; Other; Rename
+m071,mockito,3fe3b62d2bc5ac60bb85c4bed8870f51109d167c,Design / code smell,,Design / code smell,,,Commit message,,Modifier / Annotation; Signature (Parameters / Exceptions)
+m072,mockito,43028b538fc81f0725e8b6032dfb9c54494dfa9c,Feature,,Feature,,,Commit message,,Change Type; Rename
+m073,mockito,d136f2f0ed809bdf1445d5e234af9eb02ff467ee,Unknown,,Unknown,,,None (Unknown),,Modifier / Annotation
+m074,mockito,fa66960eeb74473822fe9081246f360964da6023,Bug fix,,Bug fix,,,Commit message,,Inline; Modifier / Annotation; Rename
+m075,mockito,d3e1b350217d31bb9425d8eb16be91cf7217cb8f,Unknown,,Unknown,,,None (Unknown),,Modifier / Annotation; Move; Rename
+m076,mockito,f9f26e6a59083d56c9fb0b8c3457040868690a63,Static analysis / conventions,,Static analysis / conventions,Readability / naming,,Commit message,,Modifier / Annotation
+m077,mockito,e7fd06dda31daf0c71ad1dedc76ffc9f8ecf6973,Bug fix,,Bug fix,,,Commit message,,Extract
+m078,mockito,f6d3fdae07e95483f6969ae04dc2c1925d4b53c0,Readability / naming,,Readability / naming,,,Commit message,,Inline; Modifier / Annotation; Rename
+m079,mockito,d63b75fb7f1415f14a9b3fdd79b68b44ae226d6e,Readability / naming,,Readability / naming,,,Commit message,,Change Type
+m080,mockito,0bbd3aae802b47dadd8fb1283c909d04fb8e56df,Feature,,Feature,Design / code smell,,Commit message,,Rename
+m081,mockito,c127ec83dd335dffa323a065f6d2da5f910b5ff4,Design / code smell,,Design / code smell,,,Commit message,,Inline; Modifier / Annotation; Move; Other; Rename; Signature (Parameters / Exceptions)
+m082,mockito,bd2e4bd041e87f29c0ef479982c3abc3b8044e52,Testing,,Testing,,,Commit message,,Other
+m083,mockito,48d817fe83c556e95cf84e87d9a119211351a08f,Feature,,Feature,,,Commit message,,Change Type; Extract; Other
+m084,mockito,4d987dcd923b81525c42b1333e6c4e07440776c3,API / dependency / platform,,API / dependency / platform,,,Commit message,,Move; Rename
+m085,mockito,fe09eb7dd2589bff24667f5e14a473a08fcb37a7,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Signature (Parameters / Exceptions)
+m086,mockito,fb8d63e528bee6a2c43f2b752dd52be642fc38bf,API / dependency / platform,,API / dependency / platform,,,Commit message,,Modifier / Annotation
+m087,mockito,e00c6eecef91cc3ace7c70883c3c6fa1bbbf65ad,API / dependency / platform,,API / dependency / platform,,,Commit message,,Move
+m088,mockito,f920e3a4aa523b5a189cd29b9fe92a62c7e5595f,Feature,,Feature,Design / code smell,,Commit message,,Extract; Inline; Modifier / Annotation; Rename
+m089,mockito,af098cc912eb51ba8c457c68c8dcf97fa4dbb9f2,API / dependency / platform,,API / dependency / platform,Readability / naming,,Commit message,,Change Type; Rename
+m090,mockito,97c667e4239e3f8c8fca36dbcebdd21a994181ca,Feature,,Feature,,,Commit message,,Signature (Parameters / Exceptions)
+m091,mockito,5e260bd09bd95afd3be9f701402ecf26f429e34b,Feature,Unknown,Feature,,,Commit message,None (Unknown),Change Type; Rename
+m092,mockito,ea745bffa1b47fe496bfd47f7813257b42aa80da,Feature,,Feature,,,Commit message,,Extract; Other; Signature (Parameters / Exceptions)
+m093,mockito,7f51043021625a96fe7b8167e8a87884a42eade2,Feature,,Feature,API / dependency / platform,,Commit message,,Rename
+m094,mockito,7c7f51ca780fff799e7047e3a8c9e568ba9cb435,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Hierarchy (Pull Up / Push Down / Extract Superclass); Modifier / Annotation
+m095,mockito,8470c94136b730af81e94a8c8f5c49669fdf3bde,Readability / naming,Readability / naming,Readability / naming,,,Commit message,Commit message,Change Type; Rename
+m096,mockito,71450e563fb547a0c3a0fccced3f533dd994ffa8,API / dependency / platform,,API / dependency / platform,,,Commit message,,Change Type; Rename
+m097,mockito,1a4a77996e54057ab294ce3e22fa4005d0da7132,Design / code smell,,Design / code smell,,,Commit message,,Extract; Rename; Signature (Parameters / Exceptions)
+m098,mockito,a0e31122a3206546513dd3f0b8c3658e900ba831,Feature,,Feature,,,Commit message,,Change Type; Other; Rename
+m099,mockito,ffdd1411d5deb263f9bea2a8dcadc7881eb2211c,Design / code smell,,Design / code smell,,,Commit message,,Change Type; Extract; Modifier / Annotation; Move; Rename; Signature (Parameters / Exceptions)
+m100,mockito,7b940bcead5240bd030bbe7acbb51c10be0a452b,API / dependency / platform,,API / dependency / platform,Readability / naming,,Commit message,,Extract

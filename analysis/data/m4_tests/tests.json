@@ -1,0 +1,245 @@
+{
+ "checkstyle": {
+  "q3_production_vs_test": {
+   "instances": 37865,
+   "test_instances": 21850,
+   "test_instances_pct": 57.7,
+   "refactoring_commits": 3859,
+   "commits_production_only": 1808,
+   "commits_test_only": 1645,
+   "commits_both": 406,
+   "test_share_of_java_file_changes_pct": 66.9,
+   "test_share_of_java_files_at_snapshot_pct": 93.5,
+   "test_pct_by_family": {
+    "Rename": 51.9,
+    "Modifier / Annotation": 54.8,
+    "Move": 89.3,
+    "Change Type": 45.7,
+    "Extract": 34.9,
+    "Signature (Parameters / Exceptions)": 54.7,
+    "Other": 63.0,
+    "Inline": 36.9,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 18.6
+   }
+  },
+  "q5_test_updates": {
+   "refactoring_commits": 2114,
+   "refactoring_commits_with_test_change_pct": 56.7,
+   "baseline_commits": 3805,
+   "baseline_commits_with_test_change_pct": 44.7,
+   "chi2_p_value": 9.96e-19,
+   "mantel_haenszel_odds_ratio_by_size": 1.5,
+   "by_size": {
+    "1": {
+     "refactoring_pct": 53.1,
+     "refactoring_n": 1098,
+     "baseline_pct": 41.9,
+     "baseline_n": 2837
+    },
+    "2-3": {
+     "refactoring_pct": 56.9,
+     "refactoring_n": 469,
+     "baseline_pct": 56.9,
+     "baseline_n": 522
+    },
+    "4-9": {
+     "refactoring_pct": 61.4,
+     "refactoring_n": 355,
+     "baseline_pct": 43.0,
+     "baseline_n": 265
+    },
+    "10+": {
+     "refactoring_pct": 67.7,
+     "refactoring_n": 192,
+     "baseline_pct": 55.2,
+     "baseline_n": 181
+    }
+   },
+   "matching_test": {
+    "refactored": {
+     "file_changes_with_matching_test": 3636,
+     "test_updated_same_commit_pct": 33.2,
+     "test_updated_within_30_days_pct": 68.3
+    },
+    "baseline": {
+     "file_changes_with_matching_test": 12738,
+     "test_updated_same_commit_pct": 39.5,
+     "test_updated_within_30_days_pct": 60.2
+    }
+   },
+   "by_family": {
+    "Rename": 68.5,
+    "Modifier / Annotation": 51.9,
+    "Change Type": 66.7,
+    "Extract": 64.5,
+    "Signature (Parameters / Exceptions)": 62.7,
+    "Move": 77.2,
+    "Other": 57.5,
+    "Inline": 49.3,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 51.7
+   }
+  }
+ },
+ "mockito": {
+  "q3_production_vs_test": {
+   "instances": 14326,
+   "test_instances": 5667,
+   "test_instances_pct": 39.6,
+   "refactoring_commits": 1597,
+   "commits_production_only": 726,
+   "commits_test_only": 378,
+   "commits_both": 493,
+   "test_share_of_java_file_changes_pct": 43.3,
+   "test_share_of_java_files_at_snapshot_pct": 50.3,
+   "test_pct_by_family": {
+    "Change Type": 38.7,
+    "Modifier / Annotation": 34.9,
+    "Rename": 48.6,
+    "Move": 50.6,
+    "Signature (Parameters / Exceptions)": 38.5,
+    "Extract": 23.3,
+    "Other": 40.4,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 10.9,
+    "Inline": 23.6
+   }
+  },
+  "q5_test_updates": {
+   "refactoring_commits": 1215,
+   "refactoring_commits_with_test_change_pct": 69.2,
+   "baseline_commits": 1237,
+   "baseline_commits_with_test_change_pct": 31.8,
+   "chi2_p_value": 1.97e-76,
+   "mantel_haenszel_odds_ratio_by_size": 2.98,
+   "by_size": {
+    "1": {
+     "refactoring_pct": 49.1,
+     "refactoring_n": 265,
+     "baseline_pct": 24.8,
+     "baseline_n": 803
+    },
+    "2-3": {
+     "refactoring_pct": 63.5,
+     "refactoring_n": 351,
+     "baseline_pct": 38.9,
+     "baseline_n": 283
+    },
+    "4-9": {
+     "refactoring_pct": 78.9,
+     "refactoring_n": 436,
+     "baseline_pct": 52.2,
+     "baseline_n": 113
+    },
+    "10+": {
+     "refactoring_pct": 88.3,
+     "refactoring_n": 163,
+     "baseline_pct": 65.8,
+     "baseline_n": 38
+    }
+   },
+   "matching_test": {
+    "refactored": {
+     "file_changes_with_matching_test": 1562,
+     "test_updated_same_commit_pct": 45.0,
+     "test_updated_within_30_days_pct": 69.7
+    },
+    "baseline": {
+     "file_changes_with_matching_test": 1595,
+     "test_updated_same_commit_pct": 33.2,
+     "test_updated_within_30_days_pct": 61.3
+    }
+   },
+   "by_family": {
+    "Change Type": 85.9,
+    "Modifier / Annotation": 61.2,
+    "Rename": 83.4,
+    "Move": 88.9,
+    "Signature (Parameters / Exceptions)": 84.0,
+    "Extract": 78.2,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 70.0,
+    "Other": 48.3,
+    "Inline": 83.2
+   }
+  }
+ },
+ "jabref": {
+  "q3_production_vs_test": {
+   "instances": 78222,
+   "test_instances": 17042,
+   "test_instances_pct": 21.8,
+   "refactoring_commits": 5522,
+   "commits_production_only": 4324,
+   "commits_test_only": 449,
+   "commits_both": 749,
+   "test_share_of_java_file_changes_pct": 16.6,
+   "test_share_of_java_files_at_snapshot_pct": 27.8,
+   "test_pct_by_family": {
+    "Modifier / Annotation": 37.0,
+    "Change Type": 11.5,
+    "Rename": 22.7,
+    "Signature (Parameters / Exceptions)": 26.2,
+    "Move": 16.2,
+    "Other": 15.2,
+    "Extract": 8.3,
+    "Inline": 16.5,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 3.9
+   }
+  },
+  "q5_test_updates": {
+   "refactoring_commits": 5068,
+   "refactoring_commits_with_test_change_pct": 34.3,
+   "baseline_commits": 5588,
+   "baseline_commits_with_test_change_pct": 12.9,
+   "chi2_p_value": 8.62e-152,
+   "mantel_haenszel_odds_ratio_by_size": 2.18,
+   "by_size": {
+    "1": {
+     "refactoring_pct": 21.2,
+     "refactoring_n": 1092,
+     "baseline_pct": 10.3,
+     "baseline_n": 3576
+    },
+    "2-3": {
+     "refactoring_pct": 23.7,
+     "refactoring_n": 1372,
+     "baseline_pct": 15.2,
+     "baseline_n": 1332
+    },
+    "4-9": {
+     "refactoring_pct": 33.9,
+     "refactoring_n": 1471,
+     "baseline_pct": 18.4,
+     "baseline_n": 506
+    },
+    "10+": {
+     "refactoring_pct": 60.5,
+     "refactoring_n": 1133,
+     "baseline_pct": 32.2,
+     "baseline_n": 174
+    }
+   },
+   "matching_test": {
+    "refactored": {
+     "file_changes_with_matching_test": 5261,
+     "test_updated_same_commit_pct": 49.8,
+     "test_updated_within_30_days_pct": 71.1
+    },
+    "baseline": {
+     "file_changes_with_matching_test": 3724,
+     "test_updated_same_commit_pct": 21.8,
+     "test_updated_within_30_days_pct": 55.4
+    }
+   },
+   "by_family": {
+    "Change Type": 63.3,
+    "Modifier / Annotation": 35.8,
+    "Rename": 60.0,
+    "Signature (Parameters / Exceptions)": 64.2,
+    "Move": 71.7,
+    "Other": 56.3,
+    "Extract": 43.7,
+    "Inline": 47.1,
+    "Hierarchy (Pull Up / Push Down / Extract Superclass)": 73.8
+   }
+  }
+ }
+}

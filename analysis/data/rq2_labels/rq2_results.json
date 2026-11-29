@@ -1,0 +1,917 @@
+{
+ "agreement": {
+  "commits_labeled_by_a": 300,
+  "commits_compared": 50,
+  "kappa": 0.806,
+  "observed_agreement_pct": 84.0,
+  "kappa_interpretation": "almost perfect",
+  "ai_suggestions_changed_by_reviewer": 17,
+  "ai_suggestions_changed_pct": 5.7,
+  "kappa_ai_suggestion_vs_labeler_b": 0.781,
+  "checkstyle": {
+   "compared": 17,
+   "kappa": 0.706,
+   "observed_agreement_pct": 76.5
+  },
+  "mockito": {
+   "compared": 17,
+   "kappa": 0.783,
+   "observed_agreement_pct": 82.4
+  },
+  "jabref": {
+   "compared": 16,
+   "kappa": 0.922,
+   "observed_agreement_pct": 93.8
+  },
+  "confusions": [
+   [
+    "Design / code smell / Readability / naming",
+    1
+   ],
+   [
+    "Design / code smell / Unknown",
+    1
+   ],
+   [
+    "Bug fix / Feature",
+    1
+   ],
+   [
+    "Feature / Design / code smell",
+    1
+   ],
+   [
+    "Readability / naming / Static analysis / conventions",
+    1
+   ],
+   [
+    "Design / code smell / Testing",
+    1
+   ],
+   [
+    "Design / code smell / API / dependency / platform",
+    1
+   ],
+   [
+    "Feature / Unknown",
+    1
+   ]
+  ]
+ },
+ "distribution": {
+  "all": {
+   "Feature": [
+    74,
+    24.7
+   ],
+   "Bug fix": [
+    64,
+    21.3
+   ],
+   "Design / code smell": [
+    48,
+    16.0
+   ],
+   "Readability / naming": [
+    20,
+    6.7
+   ],
+   "Static analysis / conventions": [
+    24,
+    8.0
+   ],
+   "API / dependency / platform": [
+    40,
+    13.3
+   ],
+   "Testing": [
+    19,
+    6.3
+   ],
+   "Performance": [
+    3,
+    1.0
+   ],
+   "Unknown": [
+    8,
+    2.7
+   ]
+  },
+  "checkstyle": {
+   "Feature": [
+    19,
+    19.0
+   ],
+   "Bug fix": [
+    24,
+    24.0
+   ],
+   "Design / code smell": [
+    11,
+    11.0
+   ],
+   "Readability / naming": [
+    6,
+    6.0
+   ],
+   "Static analysis / conventions": [
+    15,
+    15.0
+   ],
+   "API / dependency / platform": [
+    10,
+    10.0
+   ],
+   "Testing": [
+    13,
+    13.0
+   ],
+   "Performance": [
+    1,
+    1.0
+   ],
+   "Unknown": [
+    1,
+    1.0
+   ]
+  },
+  "mockito": {
+   "Feature": [
+    26,
+    26.0
+   ],
+   "Bug fix": [
+    15,
+    15.0
+   ],
+   "Design / code smell": [
+    18,
+    18.0
+   ],
+   "Readability / naming": [
+    10,
+    10.0
+   ],
+   "Static analysis / conventions": [
+    4,
+    4.0
+   ],
+   "API / dependency / platform": [
+    21,
+    21.0
+   ],
+   "Testing": [
+    2,
+    2.0
+   ],
+   "Performance": [
+    0,
+    0.0
+   ],
+   "Unknown": [
+    4,
+    4.0
+   ]
+  },
+  "jabref": {
+   "Feature": [
+    29,
+    29.0
+   ],
+   "Bug fix": [
+    25,
+    25.0
+   ],
+   "Design / code smell": [
+    19,
+    19.0
+   ],
+   "Readability / naming": [
+    4,
+    4.0
+   ],
+   "Static analysis / conventions": [
+    5,
+    5.0
+   ],
+   "API / dependency / platform": [
+    9,
+    9.0
+   ],
+   "Testing": [
+    4,
+    4.0
+   ],
+   "Performance": [
+    2,
+    2.0
+   ],
+   "Unknown": [
+    3,
+    3.0
+   ]
+  }
+ },
+ "family_x_motivation": {
+  "Change Type": {
+   "Feature": 29,
+   "Bug fix": 20,
+   "Design / code smell": 19,
+   "Readability / naming": 5,
+   "Static analysis / conventions": 4,
+   "API / dependency / platform": 13,
+   "Testing": 1,
+   "Performance": 2
+  },
+  "Extract": {
+   "Feature": 34,
+   "Bug fix": 22,
+   "Design / code smell": 17,
+   "Readability / naming": 4,
+   "Static analysis / conventions": 6,
+   "API / dependency / platform": 8,
+   "Testing": 5,
+   "Performance": 0
+  },
+  "Hierarchy (Pull Up / Push Down / Extract Superclass)": {
+   "Feature": 1,
+   "Bug fix": 0,
+   "Design / code smell": 5,
+   "Readability / naming": 0,
+   "Static analysis / conventions": 0,
+   "API / dependency / platform": 1,
+   "Testing": 0,
+   "Performance": 0
+  },
+  "Inline": {
+   "Feature": 8,
+   "Bug fix": 7,
+   "Design / code smell": 4,
+   "Readability / naming": 2,
+   "Static analysis / conventions": 3,
+   "API / dependency / platform": 3,
+   "Testing": 1,
+   "Performance": 0
+  },
+  "Modifier / Annotation": {
+   "Feature": 32,
+   "Bug fix": 25,
+   "Design / code smell": 26,
+   "Readability / naming": 8,
+   "Static analysis / conventions": 14,
+   "API / dependency / platform": 24,
+   "Testing": 3,
+   "Performance": 1
+  },
+  "Move": {
+   "Feature": 16,
+   "Bug fix": 5,
+   "Design / code smell": 17,
+   "Readability / naming": 1,
+   "Static analysis / conventions": 0,
+   "API / dependency / platform": 14,
+   "Testing": 9,
+   "Performance": 1
+  },
+  "Other": {
+   "Feature": 17,
+   "Bug fix": 10,
+   "Design / code smell": 9,
+   "Readability / naming": 3,
+   "Static analysis / conventions": 6,
+   "API / dependency / platform": 6,
+   "Testing": 2,
+   "Performance": 1
+  },
+  "Rename": {
+   "Feature": 40,
+   "Bug fix": 26,
+   "Design / code smell": 20,
+   "Readability / naming": 14,
+   "Static analysis / conventions": 4,
+   "API / dependency / platform": 15,
+   "Testing": 4,
+   "Performance": 0
+  },
+  "Signature (Parameters / Exceptions)": {
+   "Feature": 28,
+   "Bug fix": 17,
+   "Design / code smell": 15,
+   "Readability / naming": 2,
+   "Static analysis / conventions": 1,
+   "API / dependency / platform": 8,
+   "Testing": 0,
+   "Performance": 0
+  }
+ },
+ "dominant_family_chi2": {
+  "chi2": 93.35,
+  "dof": 49,
+  "p_value": 0.000138,
+  "cramers_v": 0.214,
+  "n": 290,
+  "cells_with_expected_below_5_pct": 65.6
+ },
+ "family_motivation_tests": [
+  {
+   "family": "Move",
+   "motivation": "Bug fix",
+   "commits_with_family": 63,
+   "share_with_family_pct": 7.9,
+   "share_without_family_pct": 25.8,
+   "odds_ratio": 0.25,
+   "p": 0.00179,
+   "p_holm": 0.1
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Feature",
+   "commits_with_family": 71,
+   "share_with_family_pct": 39.4,
+   "share_without_family_pct": 20.8,
+   "odds_ratio": 2.48,
+   "p": 0.0027,
+   "p_holm": 0.148
+  },
+  {
+   "family": "Move",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 63,
+   "share_with_family_pct": 0.0,
+   "share_without_family_pct": 10.5,
+   "odds_ratio": 0.0,
+   "p": 0.00343,
+   "p_holm": 0.185
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Testing",
+   "commits_with_family": 71,
+   "share_with_family_pct": 0.0,
+   "share_without_family_pct": 8.6,
+   "odds_ratio": 0.0,
+   "p": 0.00536,
+   "p_holm": 0.284
+  },
+  {
+   "family": "Extract",
+   "motivation": "Feature",
+   "commits_with_family": 96,
+   "share_with_family_pct": 35.4,
+   "share_without_family_pct": 20.4,
+   "odds_ratio": 2.14,
+   "p": 0.00667,
+   "p_holm": 0.347
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Testing",
+   "commits_with_family": 133,
+   "share_with_family_pct": 2.3,
+   "share_without_family_pct": 10.1,
+   "odds_ratio": 0.21,
+   "p": 0.00783,
+   "p_holm": 0.399
+  },
+  {
+   "family": "Move",
+   "motivation": "Testing",
+   "commits_with_family": 63,
+   "share_with_family_pct": 14.3,
+   "share_without_family_pct": 4.4,
+   "odds_ratio": 3.65,
+   "p": 0.00878,
+   "p_holm": 0.439
+  },
+  {
+   "family": "Rename",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 123,
+   "share_with_family_pct": 3.3,
+   "share_without_family_pct": 11.8,
+   "odds_ratio": 0.25,
+   "p": 0.00894,
+   "p_holm": 0.439
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Testing",
+   "commits_with_family": 93,
+   "share_with_family_pct": 1.1,
+   "share_without_family_pct": 9.0,
+   "odds_ratio": 0.11,
+   "p": 0.00924,
+   "p_holm": 0.444
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 71,
+   "share_with_family_pct": 1.4,
+   "share_without_family_pct": 10.4,
+   "odds_ratio": 0.12,
+   "p": 0.0126,
+   "p_holm": 0.593
+  },
+  {
+   "family": "Rename",
+   "motivation": "Readability / naming",
+   "commits_with_family": 123,
+   "share_with_family_pct": 11.4,
+   "share_without_family_pct": 3.6,
+   "odds_ratio": 3.49,
+   "p": 0.0168,
+   "p_holm": 0.775
+  },
+  {
+   "family": "Move",
+   "motivation": "Design / code smell",
+   "commits_with_family": 63,
+   "share_with_family_pct": 27.0,
+   "share_without_family_pct": 13.5,
+   "odds_ratio": 2.36,
+   "p": 0.0198,
+   "p_holm": 0.89
+  },
+  {
+   "family": "Rename",
+   "motivation": "Feature",
+   "commits_with_family": 123,
+   "share_with_family_pct": 32.5,
+   "share_without_family_pct": 20.1,
+   "odds_ratio": 1.91,
+   "p": 0.0204,
+   "p_holm": 0.896
+  },
+  {
+   "family": "Move",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 63,
+   "share_with_family_pct": 22.2,
+   "share_without_family_pct": 11.4,
+   "odds_ratio": 2.23,
+   "p": 0.0371,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Rename",
+   "motivation": "Testing",
+   "commits_with_family": 123,
+   "share_with_family_pct": 3.3,
+   "share_without_family_pct": 8.9,
+   "odds_ratio": 0.35,
+   "p": 0.0586,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 133,
+   "share_with_family_pct": 18.0,
+   "share_without_family_pct": 10.1,
+   "odds_ratio": 1.97,
+   "p": 0.0599,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 96,
+   "share_with_family_pct": 8.3,
+   "share_without_family_pct": 16.3,
+   "odds_ratio": 0.47,
+   "p": 0.0708,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Move",
+   "motivation": "Readability / naming",
+   "commits_with_family": 63,
+   "share_with_family_pct": 1.6,
+   "share_without_family_pct": 8.3,
+   "odds_ratio": 0.18,
+   "p": 0.0873,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 93,
+   "share_with_family_pct": 4.3,
+   "share_without_family_pct": 10.1,
+   "odds_ratio": 0.4,
+   "p": 0.112,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Feature",
+   "commits_with_family": 93,
+   "share_with_family_pct": 31.2,
+   "share_without_family_pct": 22.6,
+   "odds_ratio": 1.55,
+   "p": 0.148,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Readability / naming",
+   "commits_with_family": 71,
+   "share_with_family_pct": 2.8,
+   "share_without_family_pct": 8.1,
+   "odds_ratio": 0.33,
+   "p": 0.176,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 133,
+   "share_with_family_pct": 10.5,
+   "share_without_family_pct": 6.3,
+   "odds_ratio": 1.75,
+   "p": 0.206,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Design / code smell",
+   "commits_with_family": 133,
+   "share_with_family_pct": 19.5,
+   "share_without_family_pct": 13.8,
+   "odds_ratio": 1.51,
+   "p": 0.207,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Design / code smell",
+   "commits_with_family": 93,
+   "share_with_family_pct": 20.4,
+   "share_without_family_pct": 14.6,
+   "odds_ratio": 1.51,
+   "p": 0.236,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Bug fix",
+   "commits_with_family": 133,
+   "share_with_family_pct": 18.8,
+   "share_without_family_pct": 24.5,
+   "odds_ratio": 0.71,
+   "p": 0.258,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Design / code smell",
+   "commits_with_family": 71,
+   "share_with_family_pct": 21.1,
+   "share_without_family_pct": 14.9,
+   "odds_ratio": 1.53,
+   "p": 0.269,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Feature",
+   "commits_with_family": 54,
+   "share_with_family_pct": 31.5,
+   "share_without_family_pct": 23.9,
+   "odds_ratio": 1.46,
+   "p": 0.298,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "Readability / naming",
+   "commits_with_family": 96,
+   "share_with_family_pct": 4.2,
+   "share_without_family_pct": 8.2,
+   "odds_ratio": 0.49,
+   "p": 0.323,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 54,
+   "share_with_family_pct": 11.1,
+   "share_without_family_pct": 7.6,
+   "odds_ratio": 1.53,
+   "p": 0.411,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 96,
+   "share_with_family_pct": 6.2,
+   "share_without_family_pct": 9.2,
+   "odds_ratio": 0.66,
+   "p": 0.499,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Testing",
+   "commits_with_family": 54,
+   "share_with_family_pct": 3.7,
+   "share_without_family_pct": 7.1,
+   "odds_ratio": 0.5,
+   "p": 0.543,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 71,
+   "share_with_family_pct": 11.3,
+   "share_without_family_pct": 14.5,
+   "odds_ratio": 0.75,
+   "p": 0.558,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Bug fix",
+   "commits_with_family": 54,
+   "share_with_family_pct": 18.5,
+   "share_without_family_pct": 22.7,
+   "odds_ratio": 0.77,
+   "p": 0.587,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Rename",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 123,
+   "share_with_family_pct": 12.2,
+   "share_without_family_pct": 14.8,
+   "odds_ratio": 0.8,
+   "p": 0.606,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "Testing",
+   "commits_with_family": 96,
+   "share_with_family_pct": 5.2,
+   "share_without_family_pct": 7.1,
+   "odds_ratio": 0.71,
+   "p": 0.621,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Readability / naming",
+   "commits_with_family": 93,
+   "share_with_family_pct": 5.4,
+   "share_without_family_pct": 7.5,
+   "odds_ratio": 0.7,
+   "p": 0.623,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Signature (Parameters / Exceptions)",
+   "motivation": "Bug fix",
+   "commits_with_family": 71,
+   "share_with_family_pct": 23.9,
+   "share_without_family_pct": 21.3,
+   "odds_ratio": 1.17,
+   "p": 0.624,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Bug fix",
+   "commits_with_family": 28,
+   "share_with_family_pct": 25.0,
+   "share_without_family_pct": 21.6,
+   "odds_ratio": 1.21,
+   "p": 0.637,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Readability / naming",
+   "commits_with_family": 133,
+   "share_with_family_pct": 6.0,
+   "share_without_family_pct": 7.5,
+   "odds_ratio": 0.78,
+   "p": 0.649,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Feature",
+   "commits_with_family": 28,
+   "share_with_family_pct": 28.6,
+   "share_without_family_pct": 25.0,
+   "odds_ratio": 1.2,
+   "p": 0.653,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 54,
+   "share_with_family_pct": 11.1,
+   "share_without_family_pct": 14.3,
+   "odds_ratio": 0.75,
+   "p": 0.664,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Modifier / Annotation",
+   "motivation": "Feature",
+   "commits_with_family": 133,
+   "share_with_family_pct": 24.1,
+   "share_without_family_pct": 26.4,
+   "odds_ratio": 0.88,
+   "p": 0.687,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Static analysis / conventions",
+   "commits_with_family": 28,
+   "share_with_family_pct": 10.7,
+   "share_without_family_pct": 8.0,
+   "odds_ratio": 1.39,
+   "p": 0.714,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "Design / code smell",
+   "commits_with_family": 96,
+   "share_with_family_pct": 17.7,
+   "share_without_family_pct": 15.8,
+   "odds_ratio": 1.15,
+   "p": 0.737,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Extract",
+   "motivation": "Bug fix",
+   "commits_with_family": 96,
+   "share_with_family_pct": 22.9,
+   "share_without_family_pct": 21.4,
+   "odds_ratio": 1.09,
+   "p": 0.766,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 28,
+   "share_with_family_pct": 10.7,
+   "share_without_family_pct": 14.0,
+   "odds_ratio": 0.74,
+   "p": 0.779,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Rename",
+   "motivation": "Bug fix",
+   "commits_with_family": 123,
+   "share_with_family_pct": 21.1,
+   "share_without_family_pct": 22.5,
+   "odds_ratio": 0.92,
+   "p": 0.886,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "Bug fix",
+   "commits_with_family": 93,
+   "share_with_family_pct": 21.5,
+   "share_without_family_pct": 22.1,
+   "odds_ratio": 0.97,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Change Type",
+   "motivation": "API / dependency / platform",
+   "commits_with_family": 93,
+   "share_with_family_pct": 14.0,
+   "share_without_family_pct": 13.6,
+   "odds_ratio": 1.04,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Design / code smell",
+   "commits_with_family": 28,
+   "share_with_family_pct": 14.3,
+   "share_without_family_pct": 16.7,
+   "odds_ratio": 0.83,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Readability / naming",
+   "commits_with_family": 28,
+   "share_with_family_pct": 7.1,
+   "share_without_family_pct": 6.8,
+   "odds_ratio": 1.05,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Inline",
+   "motivation": "Testing",
+   "commits_with_family": 28,
+   "share_with_family_pct": 3.6,
+   "share_without_family_pct": 6.8,
+   "odds_ratio": 0.51,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Move",
+   "motivation": "Feature",
+   "commits_with_family": 63,
+   "share_with_family_pct": 25.4,
+   "share_without_family_pct": 25.3,
+   "odds_ratio": 1.0,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Design / code smell",
+   "commits_with_family": 54,
+   "share_with_family_pct": 16.7,
+   "share_without_family_pct": 16.4,
+   "odds_ratio": 1.02,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Other",
+   "motivation": "Readability / naming",
+   "commits_with_family": 54,
+   "share_with_family_pct": 5.6,
+   "share_without_family_pct": 7.1,
+   "odds_ratio": 0.76,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "family": "Rename",
+   "motivation": "Design / code smell",
+   "commits_with_family": 123,
+   "share_with_family_pct": 16.3,
+   "share_without_family_pct": 16.6,
+   "odds_ratio": 0.98,
+   "p": 1.0,
+   "p_holm": 1.0
+  }
+ ],
+ "groups": {
+  "all": {
+   "part_of_other_work_pct": 59.3,
+   "quality_driven_pct": 38.0
+  },
+  "checkstyle": {
+   "part_of_other_work_pct": 53.0,
+   "quality_driven_pct": 46.0
+  },
+  "mockito": {
+   "part_of_other_work_pct": 62.0,
+   "quality_driven_pct": 34.0
+  },
+  "jabref": {
+   "part_of_other_work_pct": 63.0,
+   "quality_driven_pct": 34.0
+  }
+ },
+ "by_commit_size": {
+  "10_or_more": {
+   "commits": 61,
+   "quality_driven_pct": 55.7,
+   "design_pct": 32.8,
+   "part_of_other_work_pct": 39.3
+  },
+  "fewer_than_10": {
+   "commits": 239,
+   "quality_driven_pct": 33.5,
+   "design_pct": 11.7,
+   "part_of_other_work_pct": 64.4
+  },
+  "fisher_quality_driven": {
+   "odds_ratio": 2.5,
+   "p": 0.00184
+  },
+  "fisher_design": {
+   "odds_ratio": 3.68,
+   "p": 0.000271
+  }
+ }
+}

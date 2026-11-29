@@ -2,7 +2,7 @@
 # Exports the commit list and commit messages of each project at its analysis snapshot.
 # Usage: ./export_git_history.sh <clone_dir> <work_dir>
 #   clone_dir: where bare clones are kept (created if missing; reused if present)
-#   work_dir:  where <project>_commits.txt and <project>_messages.txt are written
+#   work_dir:  where <project>_commits.txt, _messages.txt, _files.txt and _tree.txt are written
 set -euo pipefail
 CLONES=${1:?clone dir}; WORK=${2:?work dir}
 mkdir -p "$CLONES" "$WORK"
@@ -20,5 +20,10 @@ for p in checkstyle mockito jabref; do
   # hash, name, e-mail, subject, body: fields separated by 0x1f, records by 0x1e
   git -C "$CLONES/$p.git" log --no-merges --format='%H%x1f%aN%x1f%aE%x1f%s%x1f%b%x1e' \
       "${SNAP[$p]}" > "$WORK/${p}_messages.txt"
+  # files changed by each non-merge commit (status and path; no rename detection, so no blobs needed)
+  git -C "$CLONES/$p.git" log --no-merges --no-renames --format='@@%H' --name-status \
+      "${SNAP[$p]}" > "$WORK/${p}_files.txt"
+  # all files present at the snapshot
+  git -C "$CLONES/$p.git" ls-tree -r --name-only "${SNAP[$p]}" > "$WORK/${p}_tree.txt"
   echo "$p: $(wc -l < "$WORK/${p}_commits.txt") non-merge commits"
 done

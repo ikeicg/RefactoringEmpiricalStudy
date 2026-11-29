@@ -1,0 +1,10 @@
+family,production_instances,in_commits_that_change_tests_pct
+Change Type,2525,85.9
+Modifier / Annotation,2169,61.2
+Rename,1460,83.4
+Move,722,88.9
+Signature (Parameters / Exceptions),624,84.0
+Extract,478,78.2
+Hierarchy (Pull Up / Push Down / Extract Superclass),303,70.0
+Other,265,48.3
+Inline,113,83.2

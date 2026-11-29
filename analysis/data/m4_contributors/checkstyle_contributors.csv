@@ -1,0 +1,284 @@
+rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium,low,production
+1,rnveach,1016,388,6208,170,2992,578,2638,1132
+2,Oliver Burn,1206,339,4285,291,2621,379,1285,3269
+3,alexkravin,187,115,3190,16,2942,193,55,2810
+4,Michal Kordas,713,257,1962,11,1420,46,496,1178
+5,Mauryan Kansara,276,105,1328,0,870,51,407,5
+6,Baratali Izmailov,140,56,1267,23,109,59,1099,204
+7,Roman Ivanov,3183,222,1176,15,759,115,302,532
+8,pbludov,460,106,956,24,546,76,334,355
+9,smita_1078,271,88,940,5,614,170,156,183
+10,SteLeo1602,149,52,898,49,816,41,41,162
+11,Oleg Sukhodolsky,297,80,896,89,501,156,239,578
+12,Aman-Baliyan,74,15,842,0,833,5,4,14
+13,Lars Kühne,684,143,673,86,408,96,169,625
+14,MANISH-K-07,105,56,649,0,639,6,4,5
+15,Amit Kumar Deohoria,253,120,624,5,563,9,52,103
+16,Praveen Kumar,33,14,507,0,81,8,418,97
+17,Dmytro Kytsmen,101,76,492,0,491,1,0,11
+18,Vladislav Lisetskiy,166,68,466,28,242,38,186,375
+19,Andrei Selkin,245,79,458,47,209,100,149,319
+20,Nick Mancuso,452,70,415,9,252,41,122,372
+21,AkMo3,37,9,377,0,86,1,290,76
+22,Subbu Dantu,65,41,367,0,350,11,6,10
+23,vasilyeva,120,53,352,6,221,27,104,104
+24,Rick Giles,410,86,315,28,189,39,87,260
+25,achyuth8055,83,21,309,0,138,10,161,0
+26,Ruslan Diachenko,134,60,298,0,87,52,159,287
+27,mahfouz72,140,26,285,4,200,24,61,127
+28,Shashwat Jaiswal,364,45,284,0,177,11,96,17
+29,Brijeshthummar02,84,10,253,0,197,3,53,11
+30,Vyom-Yadav,211,38,231,12,127,35,69,94
+31,Carbon14-48,94,23,219,6,192,19,8,59
+32,stoyanK7,372,29,203,19,138,28,37,67
+33,Kevin222004,231,42,203,7,79,72,52,98
+34,Timur Tibeyev,33,16,186,1,88,24,74,103
+35,Andrew Kuchev,18,12,183,9,165,14,4,173
+36,Omar Bakry,9,2,182,0,167,15,0,0
+37,sd9616,6,3,169,0,141,20,8,0
+38,kairav mittal,33,8,166,0,154,5,7,122
+39,Youssef Alaa,56,19,165,12,129,7,29,135
+40,Ilja Dubinin,99,33,163,12,101,23,39,98
+41,Devansu-Yadav,17,6,155,0,153,2,0,0
+42,Andrei Paikin,139,37,154,6,62,38,54,112
+43,piyush kumar sadangi,74,18,154,6,130,5,19,22
+44,atharv,103,27,146,2,91,18,37,48
+45,Bhavik Patel,24,11,146,0,82,1,63,128
+46,gianmarco,97,20,141,0,96,19,26,65
+47,Rahul Khinchi,61,8,132,0,108,16,8,0
+48,mismatch,1,1,122,1,122,0,0,2
+49,Ivan Sopov,22,6,119,0,104,2,13,37
+50,Piyush Sharma,46,13,109,3,59,7,43,31
+51,slava ganyaev,15,15,107,0,107,0,0,1
+52,arturict,17,6,106,0,25,7,74,62
+53,Mohit Attry,98,18,99,0,71,7,21,37
+54,Jochen Van de Velde,13,3,88,5,49,5,34,34
+55,ayushactiveat,40,5,84,1,14,1,69,20
+56,Mariia Mykhailova,1,1,83,0,0,0,83,32
+57,Gaurab Dasgupta,71,11,79,0,44,7,28,37
+58,BBG,25,18,73,0,66,1,6,9
+59,Remko Popma,1,1,65,5,41,7,17,64
+60,maxvetrenko,64,15,65,1,26,8,31,56
+61,Luolc,17,9,64,0,40,12,12,25
+62,Damian Szczepanik,8,6,59,3,13,10,36,59
+63,Rohanraj123,35,10,54,0,44,0,10,15
+64,Abhishek-kumar09,30,10,53,0,29,6,18,52
+65,MUzairS15,26,17,52,1,15,4,33,52
+66,developer4949-code,6,3,51,0,42,6,3,0
+67,Josh Soref,30,6,51,0,48,0,3,1
+68,AsthaDhapodkar,5,4,50,0,50,0,0,0
+69,Vinisha Wagh,6,1,49,0,49,0,0,0
+70,sharang108,2,1,49,0,40,0,9,45
+71,vivek-0509,131,23,47,0,14,14,19,34
+72,Shabanov Maxim,7,1,47,0,43,4,0,0
+73,liscju,35,15,47,0,15,23,9,29
+74,Ali Akbar,4,1,45,0,39,6,0,0
+75,MonuChaudhary14,19,8,45,0,17,16,12,30
+76,abdelrhmansersawy,12,2,43,0,39,4,0,0
+77,Soumyadeep Ganguly,15,3,42,0,39,1,2,1
+78,Michael Studman,43,9,42,12,21,14,7,36
+79,Zaheer Ahmad,40,10,38,0,24,3,11,28
+80,kazachka,22,11,38,0,15,11,12,35
+81,Aleksandr Ivanov,30,14,38,0,20,11,7,21
+82,Dhanush Pothulapati,39,9,35,0,20,1,14,7
+83,Aryan Sankar,3,2,34,0,28,6,0,0
+84,haanhvu,6,1,30,0,30,0,0,30
+85,unrealwork,3,1,29,0,29,0,0,0
+86,lithops-zty,21,6,28,0,21,1,6,7
+87,Björn Kautler,30,6,28,0,13,4,11,7
+88,ychulovskyy,22,3,28,0,1,26,1,27
+89,Kexin2000,4,3,27,0,4,0,23,0
+90,Erik Silkensen,16,11,27,0,1,10,16,26
+91,pascofire,2,1,26,0,23,3,0,0
+92,Konstantinos Koutsilis,14,10,26,0,17,0,9,14
+93,Allon Mureinik,7,3,25,0,16,3,6,0
+94,Sahitya0805,18,5,24,0,21,0,3,23
+95,pirzada-ahmadfaraz,22,6,24,0,9,0,15,1
+96,Octavia Togami,5,2,24,10,18,4,2,24
+97,Harsh-Agrawal96,16,5,24,0,17,3,4,8
+98,Priyambada Roul,10,4,22,0,10,0,12,21
+99,FaraazB,1,1,22,0,3,1,18,0
+100,piyush bakde,15,7,21,0,21,0,0,0
+101,ElinaZoldnere,17,4,20,0,5,1,14,0
+102,Anmol,23,8,20,0,11,4,5,4
+103,Calixte Bonsart,1,1,19,0,18,0,1,16
+104,avadhutmali,12,4,19,0,11,0,8,0
+105,Usman Shaikh,23,11,19,0,9,0,10,1
+106,sktpy,9,4,19,0,4,1,14,2
+107,Suniti,33,8,19,0,15,2,2,2
+108,Mincong HUANG,9,1,19,0,19,0,0,0
+109,Michael Osipov,2,1,19,0,16,0,3,12
+110,attatrol,1,1,18,0,7,2,9,18
+111,Mohamed Hamed,8,4,16,0,14,0,2,13
+112,wltan,25,7,16,0,9,3,4,16
+113,Rasmus Kaj,2,1,16,7,7,8,1,16
+114,Burak KALAYCI,16,8,15,0,15,0,0,2
+115,Minghao Li,15,9,15,0,12,1,2,6
+116,Prarthana-Ramesh,5,2,14,0,2,1,11,0
+117,daksh,23,1,13,6,5,7,1,13
+118,Adam Gamil,13,4,13,0,12,1,0,0
+119,ahmedyoussefg,8,5,13,0,3,1,9,3
+120,Dmitri Priimak,1,1,13,0,2,3,8,13
+121,Md Tanvir Alam,14,5,12,0,12,0,0,0
+122,Pubudu Fernando,1,1,12,0,6,0,6,0
+123,Sagar,10,2,12,0,6,2,4,12
+124,Saad Haider,16,5,11,1,8,0,3,8
+125,ivanmalutin,9,3,11,0,10,0,1,1
+126,Daniel Gao,6,4,11,6,3,6,2,9
+127,Arin Modi,9,3,11,0,8,3,0,2
+128,BitsToBytes-Saksham,4,2,10,0,5,5,0,5
+129,Ziad Ahmed,11,2,10,0,9,0,1,1
+130,pinti0001,4,1,10,0,10,0,0,0
+131,Rick Ossendrijver,26,3,10,0,8,0,2,0
+132,Gaurav Punjabi,34,6,10,0,9,0,1,1
+133,Turkin Ivan,1,1,10,4,9,0,1,8
+134,shawn.kovalchick,1,1,10,0,4,2,4,6
+135,Travis Schneeberger,14,2,10,0,6,1,3,4
+136,Rupesh Kumar,24,1,9,0,0,0,9,0
+137,arimu1,6,2,9,0,3,4,2,1
+138,Chris,7,5,9,0,6,0,3,3
+139,Emil Bremer Orloff,2,2,9,1,2,4,3,9
+140,Nathan Naze,2,1,9,5,3,2,4,9
+141,Ishu Patel,9,4,8,1,4,0,4,7
+142,EKansh Mittal,3,1,8,0,8,0,0,0
+143,voidCounter,5,3,8,0,7,0,1,0
+144,Ziad Abd El-Fatah,4,1,8,0,0,0,8,0
+145,Tanay,13,6,8,0,7,0,1,1
+146,Markus Jung,3,1,8,0,6,0,2,0
+147,Saransh,37,3,8,0,8,0,0,0
+148,Ayushman Sachan,26,2,8,0,8,0,0,0
+149,kaustubh,12,3,8,0,4,0,4,8
+150,Michael Diamond,2,1,8,2,4,2,2,7
+151,anudeepti2004,1,1,8,0,8,0,0,0
+152,ivamly,3,1,7,0,0,0,7,0
+153,Hariom,14,2,7,0,4,2,1,5
+154,Tasneemmhammed0,8,2,7,0,2,0,5,0
+155,Yan Gao,1,1,7,0,6,0,1,7
+156,MD. Zaid,13,1,7,0,6,1,0,0
+157,akanksha,18,7,7,0,7,0,0,0
+158,patchwork01,2,1,7,0,3,2,2,7
+159,Тимур,1,1,7,1,6,0,1,6
+160,Zhenlei Huang,6,2,7,0,7,0,0,7
+161,Tima,6,3,7,0,3,4,0,4
+162,alberto.cuda,5,1,7,0,4,1,2,0
+163,Alexey,4,3,7,0,6,0,1,5
+164,Broilzzz,2,2,6,0,3,0,3,0
+165,Abhishek Maity,2,1,6,0,6,0,0,0
+166,“MrPatchz”,2,1,6,0,5,0,1,0
+167,hembhagat,8,2,6,0,5,0,1,6
+168,Parthib Basu,8,3,5,0,1,0,4,3
+169,bishoy,2,1,5,0,4,1,0,0
+170,CubeTures,2,2,5,0,4,0,1,0
+171,Shubh Srivastava,19,3,5,0,2,0,3,0
+172,Roman_Zhigunov,2,2,5,1,3,1,1,4
+173,Shubham Kumar,1,1,5,0,5,0,0,0
+174,GabrielBercaru,3,2,5,0,3,0,2,0
+175,Ben Lambeth,5,2,5,0,0,0,5,0
+176,Pavel Baranchikov,5,2,5,0,1,2,2,5
+177,James Gorman,1,1,5,0,0,4,1,5
+178,Stephan Schroevers,7,2,4,0,3,0,1,0
+179,NianJiuZst,5,1,4,0,4,0,0,4
+180,subotac,1,1,4,2,4,0,0,4
+181,surajgojanur,24,1,4,0,0,0,4,0
+182,Vincent Potucek,47,3,4,0,1,1,2,3
+183,Mahmoud Ayman,5,2,4,0,2,2,0,0
+184,abc,1,1,4,0,4,0,0,0
+185,Tahanima Chowdhury,25,1,4,0,0,0,4,0
+186,Mohanad,9,3,4,0,3,0,1,1
+187,Aayush,13,4,4,0,2,0,2,2
+188,Chao Zhang,1,1,4,0,4,0,0,2
+189,HuGanghui,21,1,4,0,1,2,1,4
+190,Wilfried Bounsi,22,3,4,0,3,0,1,2
+191,crude,1,1,4,0,4,0,0,4
+192,Ruslan Iagudin,6,2,4,0,1,1,2,4
+193,Martin Steiger,2,1,4,0,3,1,0,1
+194,Talib Hussain,2,1,3,0,3,0,0,0
+195,Aziz-755,4,2,3,0,0,1,2,3
+196,shivam,12,2,3,0,1,0,2,3
+197,AmrDeveloper,23,2,3,0,2,0,1,0
+198,Jun Lin,2,1,3,0,3,0,0,0
+199,MikhailovOlegM,1,1,3,0,3,0,0,1
+200,Giorgos Gaganis,1,1,3,0,2,0,1,1
+201,Vikramaditya Kukreja,8,1,3,0,3,0,0,1
+202,MaksimP,4,2,3,0,0,3,0,1
+203,Mehmet Can Cömert,2,1,3,0,3,0,0,3
+204,ryikaio,2,1,2,0,0,0,2,0
+205,Zbynek Konecny,2,1,2,0,0,0,2,1
+206,Ved Darji,3,1,2,0,0,0,2,2
+207,HamzehAdawi,3,1,2,0,1,1,0,0
+208,Newjin,3,1,2,0,0,0,2,0
+209,Anushree Bondia,22,2,2,0,2,0,0,0
+210,Hasita Pattapu,1,1,2,0,2,0,0,2
+211,Jack,1,1,2,0,0,1,1,2
+212,ZaeemSheikh,9,1,2,0,1,1,0,0
+213,kapishyadav,3,1,2,0,2,0,0,0
+214,Ivan Babushkin,5,2,2,0,2,0,0,0
+215,Kushagra-sedwal,10,2,2,0,2,0,0,0
+216,prathm3,8,2,2,0,2,0,0,0
+217,Gahlot Kapil,2,2,2,0,2,0,0,0
+218,Coding-Aliens,7,2,2,0,2,0,0,0
+219,Sushant Kumar Singh,2,1,2,0,2,0,0,0
+220,Guneetsinghtuli,4,2,2,0,2,0,0,0
+221,Abhinav Rajput,31,2,2,0,2,0,0,0
+222,MahmoudAbdelazim,7,2,2,0,2,0,0,0
+223,Puzeyev Alexandr,1,1,2,0,1,0,1,2
+224,Paul Campbell,1,1,2,0,0,1,1,2
+225,Nikhil Gupta,1,1,2,0,2,0,0,0
+226,Pedro Portela,2,1,2,0,2,0,0,0
+227,Petr Hejl,1,1,2,0,2,0,0,2
+228,Pieter Noordhuis,1,1,2,0,0,0,2,2
+229,Michael Vorburger,6,1,2,0,0,0,2,2
+230,Julian Hyde,2,1,2,0,2,0,0,2
+231,pulse00,1,1,2,0,2,0,0,2
+232,SidheshwarSarangal,14,1,1,0,1,0,0,1
+233,Aizal Khan,5,1,1,0,0,0,1,1
+234,Diogo Pereira,1,1,1,0,0,0,1,1
+235,Gusti Maulana,1,1,1,0,0,0,1,1
+236,Suryanshu Agrawal,8,1,1,0,1,0,0,0
+237,Krish-876,7,1,1,0,1,0,0,0
+238,Isha Singh,1,1,1,0,1,0,0,0
+239,Jake Potrebic,1,1,1,0,0,0,1,1
+240,Eduard-Cristian Stefan,1,1,1,0,0,0,1,0
+241,vishakha-mali,17,1,1,0,1,0,0,0
+242,Kai Moschcau,1,1,1,0,0,1,0,1
+243,aboro-code,5,1,1,0,1,0,0,0
+244,Vignesh Mudhiraj,2,1,1,0,0,1,0,0
+245,Mostafahassen1,3,1,1,0,1,0,0,0
+246,Devarsh Mavani,2,1,1,0,1,0,0,0
+247,absolutely-sam,1,1,1,0,1,0,0,0
+248,Prathamesh-007,2,1,1,0,1,0,0,0
+249,Omar Shawky,3,1,1,0,1,0,0,0
+250,ChristianCecili,2,1,1,0,1,0,0,0
+251,Charisma Kausar,2,1,1,0,1,0,0,0
+252,Tarun Alapati,2,1,1,0,1,0,0,0
+253,plan3d,1,1,1,0,0,1,0,1
+254,zuev kirill,3,1,1,0,1,0,0,0
+255,Yukai Xiao,1,1,1,0,1,0,0,0
+256,rishivardhanm,1,1,1,0,1,0,0,0
+257,Kumar Kalpadiptya Roy,7,1,1,0,0,1,0,1
+258,jxr98,8,1,1,0,0,1,0,1
+259,Sander Gielisse,1,1,1,0,0,0,1,1
+260,Amr Bumadian,4,1,1,0,1,0,0,0
+261,Ritik2604,6,1,1,0,1,0,0,0
+262,sd1998,6,1,1,0,1,0,0,1
+263,jack870131,13,1,1,0,0,0,1,0
+264,Nikolaos Georgiou,1,1,1,0,0,1,0,1
+265,surajumang,1,1,1,0,0,1,0,0
+266,reudismam,1,1,1,0,0,0,1,0
+267,vaano94,1,1,1,0,1,0,0,1
+268,Artem Dudkin,3,1,1,0,1,0,0,1
+269,Liam Miller-Cushon,4,1,1,0,1,0,0,1
+270,Vivek Rao,1,1,1,0,0,0,1,1
+271,Akshita,1,1,1,0,1,0,0,0
+272,Samuel Gu,2,1,1,0,1,0,0,0
+273,GitToasterhub,2,1,1,0,1,0,0,0
+274,Saideep,1,1,1,0,1,0,0,0
+275,Volker Boerchers,1,1,1,0,0,1,0,1
+276,Dzmitry Rusak,1,1,1,0,0,0,1,1
+277,idarmans,1,1,1,0,0,0,1,0
+278,Phillip Webb,1,1,1,0,0,0,1,1
+279,WonderCsabo,2,1,1,0,0,0,1,0
+280,Gustav Carlson,1,1,1,0,0,0,1,1
+281,Vladimir Sitnikov,5,1,1,0,1,0,0,1
+282,Christoph Kutzinski,1,1,1,0,1,0,0,1
+283,Jacob Tomaw,1,1,1,0,1,0,0,0
