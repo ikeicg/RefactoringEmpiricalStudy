@@ -1,0 +1,59 @@
+{
+ "commits_labeled_by_a": 300,
+ "commits_compared": 50,
+ "kappa": 0.806,
+ "observed_agreement_pct": 84.0,
+ "kappa_interpretation": "almost perfect",
+ "ai_suggestions_changed_by_reviewer": 17,
+ "ai_suggestions_changed_pct": 5.7,
+ "kappa_ai_suggestion_vs_labeler_b": 0.781,
+ "checkstyle": {
+  "compared": 17,
+  "kappa": 0.706,
+  "observed_agreement_pct": 76.5
+ },
+ "mockito": {
+  "compared": 17,
+  "kappa": 0.783,
+  "observed_agreement_pct": 82.4
+ },
+ "jabref": {
+  "compared": 16,
+  "kappa": 0.922,
+  "observed_agreement_pct": 93.8
+ },
+ "confusions": [
+  [
+   "Design / code smell / Readability / naming",
+   1
+  ],
+  [
+   "Design / code smell / Unknown",
+   1
+  ],
+  [
+   "Bug fix / Feature",
+   1
+  ],
+  [
+   "Feature / Design / code smell",
+   1
+  ],
+  [
+   "Readability / naming / Static analysis / conventions",
+   1
+  ],
+  [
+   "Design / code smell / Testing",
+   1
+  ],
+  [
+   "Design / code smell / API / dependency / platform",
+   1
+  ],
+  [
+   "Feature / Unknown",
+   1
+  ]
+ ]
+}

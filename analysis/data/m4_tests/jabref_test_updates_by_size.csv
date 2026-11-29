@@ -1,0 +1,5 @@
+production_java_files_changed,refactoring_commits,refactoring_commits_with_test_change_pct,baseline_commits,baseline_commits_with_test_change_pct
+1,1092,21.2,3576,10.3
+2-3,1372,23.7,1332,15.2
+4-9,1471,33.9,506,18.4
+10+,1133,60.5,174,32.2

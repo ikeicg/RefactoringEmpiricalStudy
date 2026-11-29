@@ -1,0 +1,138 @@
+rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium,low,production
+1,Szczepan Faber,2782,971,8317,737,5929,621,1767,4923
+2,Brice Dutheil,516,186,1658,155,1271,199,188,899
+3,Tim van der Lippe,189,44,884,41,700,47,137,831
+4,Rafael Winterhalter,241,92,810,34,628,48,134,586
+5,Christian Schwarz,37,30,457,14,403,23,31,385
+6,temp-droid,3,2,383,0,356,0,27,0
+7,Pascal Schumacher,40,20,214,4,163,0,51,76
+8,wesandevie,17,12,145,30,106,22,17,52
+9,Mirko Alicastro,8,4,115,1,83,1,31,85
+10,Andy Coates,8,7,111,1,95,7,9,55
+11,Philip P. Moltmann,9,7,77,6,71,2,4,34
+12,Stephan Schroevers,6,5,62,0,46,10,6,33
+13,Igor Czechowski,35,5,60,6,56,3,1,30
+14,Bartosz Bankowski,30,11,55,11,27,14,14,43
+15,Tim Perry,6,5,52,19,45,7,0,44
+16,EugeneLesnov,1,1,49,0,49,0,0,49
+17,Lukasz Szewc,15,9,45,1,27,10,8,25
+18,[e-mail used as name],10,5,40,0,26,6,8,14
+19,Kurt Alfred Kluever,3,1,39,0,34,4,1,38
+20,Joshua Selbo,8,1,34,20,9,24,1,34
+21,Hynek Mlnarik,3,1,29,9,21,8,0,12
+22,jerzykrlk,5,3,28,2,24,4,0,12
+23,Serge Bishyr,5,2,27,0,18,0,9,24
+24,David Wallace,5,2,27,6,15,9,3,14
+25,Marcin Grzejszczak,12,7,24,0,21,1,2,20
+26,Allon Murienik,25,5,23,0,20,2,1,20
+27,Marc Philipp,12,7,22,0,18,3,1,17
+28,Ryan Pickett,1,1,22,0,19,0,3,4
+29,Erhard Pointl,45,4,21,0,21,0,0,1
+30,Continuous Delivery Drone,431,1,21,0,6,2,13,0
+31,Andre Brait,2,2,20,1,13,4,3,18
+32,James Baker,2,2,20,1,14,4,2,5
+33,jakobjo,1,1,20,0,6,8,6,0
+34,Kamil Szymanski,3,3,17,0,17,0,0,10
+35,Andrew Kozel,2,2,16,0,9,1,6,11
+36,jfrantzius,5,4,14,0,7,0,7,13
+37,Johannes Spangenberg,1,1,14,0,8,2,4,14
+38,Philippe Kernevez,3,2,12,0,12,0,0,12
+39,kriegfrj,2,2,12,0,6,3,3,2
+40,Joseph Walton,4,3,12,3,8,3,1,8
+41,Sangwoo Lee,9,3,11,2,7,3,1,11
+42,Jesse Wilson,5,3,11,0,4,2,5,7
+43,saurabh7248,2,2,10,0,9,0,1,9
+44,Andreas Turban,8,5,9,0,4,1,4,8
+45,Yevhen Lazhyntsev,1,1,9,0,7,1,1,3
+46,Dmitry Timofeev,6,2,9,0,0,8,1,2
+47,pimterry,8,4,9,0,9,0,0,1
+48,Piotr Przybylak,1,1,8,0,7,0,1,0
+49,Andrei Silviu Dragnea,4,2,8,0,2,0,6,7
+50,Max Grabenhorst,1,1,8,4,4,4,0,8
+51,Giulio Longfils,2,1,7,0,5,0,2,2
+52,Ashley,7,3,7,0,3,4,0,7
+53,Mathieu Fortin,3,2,7,0,5,0,2,3
+54,Ben Yu,4,1,7,0,6,0,1,2
+55,David M,1,1,6,0,0,0,6,6
+56,Marcono1234,5,1,6,0,6,0,0,1
+57,Bruno Bonanno,3,1,6,0,1,5,0,3
+58,Marcin Zajączkowski,26,3,6,0,5,0,1,4
+59,Gunnar Wagenknecht,3,1,6,0,6,0,0,2
+60,alberski,5,3,6,0,6,0,0,1
+61,Zylox,1,1,5,0,2,0,3,5
+62,K. Siva Prasad Reddy,1,1,5,0,5,0,0,5
+63,Christoph Dreis,1,1,5,0,2,1,2,5
+64,Jazzepi,2,1,5,0,1,4,0,4
+65,bruce,1,1,5,0,5,0,0,5
+66,pbielicki,4,2,5,0,3,0,2,3
+67,Adrian-Kim,2,1,4,0,3,0,1,0
+68,Eugene Platonov,1,1,4,0,1,0,3,4
+69,Andriy Redko,9,3,4,1,2,1,1,3
+70,dean-burdaky,2,1,4,4,0,4,0,4
+71,Dr. Thomas Tautenhahn,1,1,4,0,4,0,0,1
+72,Ivo Šmíd,1,1,4,1,4,0,0,4
+73,Jeffrey Falgout,2,2,4,1,2,2,0,4
+74,Hugh Hamill,3,2,4,0,1,0,3,4
+75,tmurakami,5,1,3,0,1,2,0,3
+76,Oliver Gierke,1,1,3,0,2,0,1,3
+77,Alberto Scotto,2,1,3,0,2,1,0,3
+78,Philipp Jardas,2,1,3,0,2,1,0,0
+79,david,8,1,3,0,3,0,0,0
+80,Ariel-isaacm,1,1,3,0,1,0,2,3
+81,Tom Ball,2,1,3,1,2,1,0,3
+82,Ken Dombeck,1,1,3,0,3,0,0,0
+83,Ian Parkinson,3,1,3,1,3,0,0,1
+84,MEDDAH Julien,1,1,3,0,3,0,0,3
+85,[e-mail used as name],1,1,3,0,1,2,0,2
+86,Thach Le,4,1,2,0,2,0,0,0
+87,Mikaël Francoeur,4,1,2,0,2,0,0,2
+88,StevenCurran,1,1,2,0,0,0,2,2
+89,Jean-Baptiste Mille,1,1,2,0,2,0,0,0
+90,Federico Fissore,2,1,2,0,2,0,0,2
+91,Fr Jeremy Krieg,2,1,2,0,1,0,1,1
+92,Patouche,1,1,2,0,1,0,1,0
+93,Venkata Jaswanth,1,1,2,0,1,0,1,2
+94,yyvess,2,1,2,0,2,0,0,2
+95,thesnowgoose,2,1,2,0,0,0,2,2
+96,Evgeny Astafev,1,1,2,0,1,0,1,1
+97,fluentfuture,4,1,2,0,0,0,2,0
+98,David Maciver,3,2,2,0,0,0,2,2
+99,Ivan Vershinin,1,1,2,0,2,0,0,0
+100,[e-mail used as name],1,1,2,0,0,1,1,2
+101,DragonFSKY,1,1,1,0,0,0,1,1
+102,Hünkar Can Tunç,1,1,1,0,1,0,0,1
+103,Markus Gaisbauer,1,1,1,0,0,0,1,1
+104,Miguel Graham,1,1,1,0,0,0,1,1
+105,Michael Kramer,1,1,1,0,0,0,1,0
+106,David Saff,1,1,1,0,1,0,0,0
+107,Pranoti Durugkar,1,1,1,0,1,0,0,1
+108,Valery Yatsynovich,4,1,1,0,0,1,0,0
+109,Chris Egerton,2,1,1,0,0,0,1,1
+110,Alexander von Trostorff,1,1,1,0,0,1,0,1
+111,Chris Povirk,1,1,1,0,1,0,0,1
+112,Krzysztof Krasoń,1,1,1,0,1,0,0,1
+113,tobiasbaum,1,1,1,0,0,0,1,1
+114,Thibault Helsmoortel,1,1,1,0,1,0,0,1
+115,fishautumn,1,1,1,0,1,0,0,0
+116,Dmitry Vyazelenko,1,1,1,0,1,0,0,1
+117,Charles Munger,3,1,1,0,1,0,0,0
+118,A248,1,1,1,0,0,1,0,0
+119,Stefan Bohn,1,1,1,0,0,1,0,1
+120,Marcin Mikołajczyk,2,1,1,0,0,1,0,1
+121,Fabian Mendez,1,1,1,0,1,0,0,1
+122,Tokuhiro Matsuno,3,1,1,0,0,1,0,1
+123,Dominik Stadler,1,1,1,0,0,0,1,1
+124,TDurak,1,1,1,0,1,0,0,0
+125,LihMeh,1,1,1,0,0,1,0,1
+126,brettchabot,1,1,1,0,0,1,0,1
+127,Anuraag Agrawal,1,1,1,0,1,0,0,1
+128,Sanne Grinovero,1,1,1,0,0,1,0,1
+129,Alex Simkin,2,1,1,0,1,0,0,1
+130,Roman Elizarov,2,1,1,0,1,0,0,1
+131,paulduffin,1,1,1,1,1,0,0,1
+132,LiamClark,1,1,1,0,1,0,0,1
+133,Hans Joachim Desserud,3,1,1,0,1,0,0,0
+134,Lovro Pandzic,7,1,1,0,1,0,0,1
+135,U-Michal-Komputer\Michal,2,1,1,0,0,0,1,1
+136,Lucas Cavalcanti & Caires Vinicius & Victor Kendy,2,1,1,0,1,0,0,1
+137,David Gageot,1,1,1,0,0,0,1,1
