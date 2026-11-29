@@ -1,25 +1,25 @@
 rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium,low,production
-1,Szczepan Faber,2782,971,8317,737,5929,621,1767,4923
-2,Brice Dutheil,516,186,1658,155,1271,199,188,899
+1,Szczepan Faber,2782,971,8317,710,5929,621,1767,4923
+2,Brice Dutheil,516,186,1658,152,1271,199,188,899
 3,Tim van der Lippe,189,44,884,41,700,47,137,831
 4,Rafael Winterhalter,241,92,810,34,628,48,134,586
-5,Christian Schwarz,37,30,457,14,403,23,31,385
+5,Christian Schwarz,37,30,457,13,403,23,31,385
 6,temp-droid,3,2,383,0,356,0,27,0
 7,Pascal Schumacher,40,20,214,4,163,0,51,76
-8,wesandevie,17,12,145,30,106,22,17,52
+8,wesandevie,17,12,145,28,106,22,17,52
 9,Mirko Alicastro,8,4,115,1,83,1,31,85
 10,Andy Coates,8,7,111,1,95,7,9,55
-11,Philip P. Moltmann,9,7,77,6,71,2,4,34
+11,Philip P. Moltmann,9,7,77,5,71,2,4,34
 12,Stephan Schroevers,6,5,62,0,46,10,6,33
 13,Igor Czechowski,35,5,60,6,56,3,1,30
 14,Bartosz Bankowski,30,11,55,11,27,14,14,43
-15,Tim Perry,6,5,52,19,45,7,0,44
+15,Tim Perry,6,5,52,18,45,7,0,44
 16,EugeneLesnov,1,1,49,0,49,0,0,49
 17,Lukasz Szewc,15,9,45,1,27,10,8,25
 18,[e-mail used as name],10,5,40,0,26,6,8,14
 19,Kurt Alfred Kluever,3,1,39,0,34,4,1,38
 20,Joshua Selbo,8,1,34,20,9,24,1,34
-21,Hynek Mlnarik,3,1,29,9,21,8,0,12
+21,Hynek Mlnarik,3,1,29,8,21,8,0,12
 22,jerzykrlk,5,3,28,2,24,4,0,12
 23,Serge Bishyr,5,2,27,0,18,0,9,24
 24,David Wallace,5,2,27,6,15,9,3,14
@@ -30,7 +30,7 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 29,Erhard Pointl,45,4,21,0,21,0,0,1
 30,Continuous Delivery Drone,431,1,21,0,6,2,13,0
 31,Andre Brait,2,2,20,1,13,4,3,18
-32,James Baker,2,2,20,1,14,4,2,5
+32,James Baker,2,2,20,0,14,4,2,5
 33,jakobjo,1,1,20,0,6,8,6,0
 34,Kamil Szymanski,3,3,17,0,17,0,0,10
 35,Andrew Kozel,2,2,16,0,9,1,6,11

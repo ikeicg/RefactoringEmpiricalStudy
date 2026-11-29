@@ -1,26 +1,26 @@
 rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium,low,production
-1,Oliver Kopp,4443,653,12183,766,9944,890,1349,5945
-2,Tobias Diez,1152,539,11179,1161,7935,1167,2077,8379
-3,Simon Harrer,836,300,8990,588,6367,473,2150,8244
-4,Carl Christian Snethlage,527,283,7585,895,6305,619,661,6744
-5,Oscar Gustafsson,954,500,7585,762,3649,731,3205,6736
-6,Christoph,2662,486,3764,184,2833,295,636,2618
-7,Stefan Kolb,952,296,3606,506,2214,167,1225,3038
-8,mortenalver,1048,383,2074,225,1186,343,545,2074
+1,Oliver Kopp,4443,653,12183,750,9944,890,1349,5945
+2,Tobias Diez,1152,539,11179,1155,7935,1167,2077,8379
+3,Simon Harrer,836,300,8990,582,6367,473,2150,8244
+4,Carl Christian Snethlage,527,283,7585,884,6305,619,661,6744
+5,Oscar Gustafsson,954,500,7585,754,3649,731,3205,6736
+6,Christoph,2662,486,3764,174,2833,295,636,2618
+7,Stefan Kolb,952,296,3606,502,2214,167,1225,3038
+8,mortenalver,1048,383,2074,220,1186,343,545,2074
 9,matthiasgeiger,346,104,1724,1171,1490,45,189,1551
 10,coezbek,173,70,1648,13,849,100,699,1497
 11,Joerg Lenhard,641,273,1541,223,639,420,482,1452
-12,Subhramit Basu,250,85,1267,18,684,122,461,1032
-13,Ruslan,93,46,1007,211,822,125,60,976
+12,Subhramit Basu,250,85,1267,16,684,122,461,1032
+13,Ruslan,93,46,1007,205,822,125,60,976
 14,Yichen Sun,1,1,790,0,763,2,25,0
-15,Jörg Lenhard,76,38,616,89,420,17,179,265
+15,Jörg Lenhard,76,38,616,88,420,17,179,265
 16,jzieren,277,89,608,37,395,105,108,608
-17,Loay Ghreeb,54,29,607,43,453,61,93,532
-18,David Méndez,86,48,578,53,386,77,115,422
-19,Philip,30,15,519,129,348,117,54,509
+17,Loay Ghreeb,54,29,607,38,453,61,93,532
+18,David Méndez,86,48,578,51,386,77,115,422
+19,Philip,30,15,519,126,348,117,54,509
 20,Houssem Nasri,71,34,511,115,389,80,42,494
 21,Linus Dietz,262,49,351,20,289,14,48,325
-22,Dark Blue,40,24,321,27,222,54,45,311
+22,Dark Blue,40,24,321,26,222,54,45,311
 23,Dominik Voigt,25,16,317,21,245,31,41,261
 24,Christian Bartsch,84,39,273,18,143,44,86,253
 25,turhantolgaunal,5,5,260,1,149,1,110,117
@@ -31,13 +31,13 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 30,Abraham Polk,14,8,204,12,149,20,35,174
 31,Admir Obralija,32,16,203,13,140,33,30,164
 32,Jonatan Asketorp,43,17,200,4,110,44,46,143
-33,Morten Omholt Alver,196,48,199,5,65,13,121,199
+33,Morten Omholt Alver,196,48,199,4,65,13,121,199
 34,braunch,70,38,198,5,132,25,41,179
 35,Sascha Zeller,53,29,174,18,106,43,25,98
 36,Ryan Carpenter,1,1,173,0,0,0,173,172
-37,Marius Hanl,12,9,153,6,112,21,20,139
+37,Marius Hanl,12,9,153,5,112,21,20,139
 38,Loay Tarek Mostafa,26,17,141,9,78,43,20,113
-39,Wanling,31,10,138,11,75,21,42,109
+39,Wanling,31,10,138,9,75,21,42,109
 40,Rehan Chalana,1,1,133,6,94,5,34,117
 41,Florian Beetz,27,6,117,16,82,15,20,117
 42,Akash Deep,1,1,115,0,115,0,0,0
@@ -52,10 +52,10 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 51,Johannes Hupe,37,11,82,10,47,7,28,75
 52,colinhex,47,14,79,0,60,5,14,43
 53,Naitoreivun,3,2,77,0,21,10,46,75
-54,Tobias Unger,5,4,76,1,23,7,46,76
+54,Tobias Unger,5,4,76,0,23,7,46,76
 55,Faneesh Juneja,24,13,75,1,45,16,14,72
 56,Umut Akbayin,1,1,73,4,63,3,7,66
-57,mspiegel,32,19,71,4,34,11,26,71
+57,mspiegel,32,19,71,2,34,11,26,71
 58,lpatton,17,6,66,11,44,16,6,66
 59,Rob Platt,2,2,65,3,47,2,16,47
 60,Avery,2,2,64,0,60,4,0,3
@@ -70,7 +70,7 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 69,Saulius Gražulis,4,2,52,36,12,36,4,45
 70,marisuki,16,5,51,9,36,4,11,51
 71,OnNorveg,3,3,50,16,32,16,2,50
-72,Marika-Academic,1,1,50,7,20,2,28,50
+72,Marika-Academic,1,1,50,6,20,2,28,50
 73,dragos222,17,9,50,2,48,2,0,50
 74,Bohdan,5,3,48,5,39,4,5,40
 75,Peiyao,2,2,48,2,25,0,23,26
@@ -78,14 +78,14 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 77,Patrick Scheibe,21,8,47,6,36,4,7,47
 78,Zeyad Abdelfattah,20,8,43,8,31,5,7,43
 79,leaf-soba,18,13,43,3,26,9,8,34
-80,arudert,20,6,43,2,12,22,9,43
+80,arudert,20,6,43,1,12,22,9,43
 81,kiar,57,13,42,5,23,9,10,42
 82,Merlin,2,2,38,0,26,8,4,8
 83,zkl-ai,1,1,33,6,30,0,3,26
 84,Ganesh,5,5,32,0,16,6,10,31
 85,Grzegorz Popiel,6,2,32,0,29,2,1,30
 86,statxc,1,1,30,12,21,9,0,30
-87,shubham kapoor,6,4,30,4,13,3,14,29
+87,shubham kapoor,6,4,30,3,13,3,14,29
 88,Rebecca Williams,3,2,29,0,24,4,1,1
 89,Priyanshu Gupta,23,11,29,1,22,3,4,27
 90,Dario Safa,3,2,29,0,10,14,5,0
@@ -123,7 +123,7 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 122,Giovanni Caldarola,2,2,19,2,18,1,0,19
 123,Abdelrhman Deif,3,2,18,2,10,4,4,18
 124,Simarjit Singh,1,1,18,0,13,0,5,16
-125,Angie Chang,1,1,18,1,16,2,0,18
+125,Angie Chang,1,1,18,0,16,2,0,18
 126,conorfos,15,6,18,3,11,5,2,17
 127,Anh Nghia Tran,10,4,18,0,11,4,3,18
 128,ThiloteE,21,2,17,0,11,2,4,17
@@ -197,7 +197,7 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 196,Nick Mancuso,4,3,8,0,4,0,4,8
 197,Ethan Harris,2,1,8,0,3,0,5,8
 198,125m125,4,2,8,1,5,2,1,5
-199,Muskan Raghav,4,3,7,1,4,1,2,6
+199,Muskan Raghav,4,3,7,0,4,1,2,6
 200,Yichen Yang,1,1,7,0,7,0,0,7
 201,Alessio Gazzara,5,3,7,0,7,0,0,7
 202,flyjoanne,2,2,7,0,1,3,3,4
@@ -311,7 +311,7 @@ rank,developer,commits,refactoring_commits,refactorings,design_level,high,medium
 310,LeonhardWolz,1,1,3,0,2,0,1,3
 311,steph37tours,9,3,3,0,2,1,0,1
 312,Christoph Hochreiner,20,2,3,0,3,0,0,3
-313,Mathias Walter,5,1,3,1,0,3,0,3
+313,Mathias Walter,5,1,3,0,0,3,0,3
 314,Ling Wang,4,1,3,0,0,3,0,3
 315,noravanq,1,1,3,0,0,2,1,3
 316,strassfn,6,2,3,0,1,0,2,3

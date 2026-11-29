@@ -64,9 +64,12 @@ minutes. The run overwrites `analysis/data/`. It uses the same random seed as th
 | `<project>_contributors.csv` | Every developer who refactored: commits, refactoring commits, refactorings, design-level refactorings, refactorings per Murphy-Hill level, production refactorings. |
 | `fig_contributors_lorenz.pdf`, `.png` | Share of commits, refactorings and design-level refactorings held by the most active developers. |
 
-*Design-level* refactorings change how responsibilities are divided between classes, packages or the type
-hierarchy (move/extract/inline class, pull up/push down, move method/attribute, move package, ...), in
-production code only. The full list is `DESIGN` in `scripts/m4_contributors.py`.
+*Design-level* refactorings move features between classes or change the class hierarchy, in production
+code only. They follow two chapters of Fowler's catalogue, Moving Features Between Objects (Move Method,
+Move Field, Extract Class, Inline Class) and Dealing with Generalization (Pull Up/Push Down Method or
+Field, Extract Superclass/Subclass/Interface, Collapse Hierarchy), plus Move Class and Move Package; a
+combined type such as Extract And Move Method counts when it contains one of these. The full list is
+`DESIGN` in `scripts/m4_contributors.py`.
 
 ### `data/m4_tests/`: production vs test code, and test updates (Milestone 4, questions 3 and 5)
 

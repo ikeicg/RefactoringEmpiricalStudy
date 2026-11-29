@@ -6,9 +6,9 @@ Usage: python3 m4_contributors.py <datasets_dir> <commits_dir> <out_dir>
   out_dir:      contributors.json, <project>_contributors.csv, fig_contributors_lorenz.pdf/.png
 
 Developers are merged across name/e-mail aliases and bots are excluded, exactly as in Section 5.6.
-"Design-level" refactorings are those that change how responsibilities are divided between classes,
-packages or the type hierarchy (DESIGN below), i.e. the refactorings that significantly affect the
-design. They are counted in production code only: moving test classes does not change the design. Murphy-Hill levels (section5_activity.py) are reported as well.
+"Design-level" refactorings move features between classes or change the class hierarchy (DESIGN below,
+following two chapters of Fowler's catalogue, plus Move Class and Move Package), i.e. the refactorings
+that significantly affect the design. They are counted in production code only: moving test classes does not change the design. Murphy-Hill levels (section5_activity.py) are reported as well.
 """
 import csv, json, os, sys, collections
 import matplotlib
@@ -22,13 +22,15 @@ from section5_activity import level  # same Murphy-Hill levels as Section 5.4
 P = ["checkstyle", "mockito", "jabref"]
 N = {"checkstyle": "Checkstyle", "mockito": "Mockito", "jabref": "JabRef"}
 
+# Fowler's catalogue: "Moving Features Between Objects" and "Dealing with Generalization", plus Move Class and
+# Move Package (moving code between packages). Combined types count when they contain one of these.
 DESIGN = {
-    "Extract Class", "Extract Interface", "Extract Superclass", "Extract Subclass", "Collapse Hierarchy",
+    "Move Method", "Move Attribute", "Extract Class", "Inline Class",
     "Pull Up Method", "Pull Up Attribute", "Push Down Method", "Push Down Attribute",
-    "Move Method", "Move Attribute", "Move And Rename Method", "Move And Rename Attribute",
-    "Extract And Move Method", "Move And Inline Method", "Move Class", "Move And Rename Class",
-    "Move Package", "Merge Class", "Split Class", "Merge Package", "Split Package", "Inline Class",
-    "Change Type Declaration Kind", "Replace Anonymous With Class", "Introduce Polymorphism",
+    "Extract Superclass", "Extract Subclass", "Extract Interface", "Collapse Hierarchy",
+    "Move Class", "Move Package",
+    "Move And Rename Method", "Move And Rename Attribute", "Move And Rename Class",
+    "Extract And Move Method", "Move And Inline Method",
 }
 
 
